@@ -1,0 +1,2 @@
+run_name,architecture,training_seconds,epochs_completed,best_validation_loss
+mlp,mlp,335.2854731082916,12,3.3312877675761348

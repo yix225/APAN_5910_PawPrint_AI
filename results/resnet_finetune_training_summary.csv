@@ -1,0 +1,2 @@
+run_name,architecture,training_seconds,epochs_completed,best_validation_loss
+resnet_finetune,resnet_finetune,2856.1282398700714,15,0.24379285619310712

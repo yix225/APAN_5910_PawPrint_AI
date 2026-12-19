@@ -1,0 +1,2 @@
+run_name,architecture,training_seconds,epochs_completed,best_validation_loss
+resnet_frozen,resnet_frozen,1537.5675311088562,12,0.3191002354673717

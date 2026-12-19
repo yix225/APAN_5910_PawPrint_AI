@@ -1,17 +1,26 @@
 [project]
 name = "apan-5910-pawprint-ai"
 version = "0.1.0"
-description = "Add your description here"
-readme = "README.md"
-authors = [
-    { name = "yix225", email = "yix225@lehigh.edu" }
+description = "Deep learning for mixed-breed pet visual identification"
+requires-python = ">=3.11,<3.13"
+
+dependencies = [
+    "torch==2.2.2",
+    "torchvision==0.17.2",
+    "numpy>=1.24,<2.0",
+    "pandas>=2.2,<4",
+    "scikit-learn>=1.5,<2",
+    "matplotlib>=3.9,<4",
+    "seaborn>=0.13,<1",
+    "Pillow>=10.4,<13",
+    "streamlit>=1.40,<2",
+    "plotly>=5.24,<7",
+    "tqdm>=4.66,<5",
+    "pytest>=8,<10"
 ]
-requires-python = ">=3.11"
-dependencies = []
 
-[project.scripts]
-apan-5910-pawprint-ai = "apan_5910_pawprint_ai:main"
-
-[build-system]
-requires = ["uv_build>=0.12.22,<0.13.0"]
-build-backend = "uv_build"
+[tool.uv]
+package = false
+required-environments = [
+    "sys_platform == 'darwin' and platform_machine == 'x86_64'",
+]

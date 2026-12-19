@@ -1,0 +1,19 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+
+# Oxford-IIIT Pet dataset
+data/oxford-iiit-pet/
+
+# External evaluation images
+data/external/images/
+
+# Trained models
+checkpoints/
+*.pt
+*.pth
+
+.env

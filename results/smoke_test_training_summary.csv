@@ -1,0 +1,2 @@
+run_name,architecture,training_seconds,epochs_completed,best_validation_loss
+smoke_test,cnn,229.6261818408966,1,3.578077528787696
