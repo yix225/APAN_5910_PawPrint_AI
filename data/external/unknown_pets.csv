@@ -1,0 +1,11 @@
+pet_id,image_path,species,reported_breed,source_url,author,license,license_url
+cat_01,images/cat_01.jpg,Cat,Domestic Shorthair,https://commons.wikimedia.org/wiki/File:Domestic_Short_Hair_Cat.jpg,Benjamin Carr,CC0,http://creativecommons.org/publicdomain/zero/1.0/deed.en
+cat_02,images/cat_02.jpg,Cat,Domestic Shorthair,https://commons.wikimedia.org/wiki/File:Cat_0088.jpg,Ronincmc,CC BY 4.0,https://creativecommons.org/licenses/by/4.0
+cat_03,images/cat_03.jpg,Cat,Domestic Shorthair,"https://commons.wikimedia.org/wiki/File:Cat_in_a_garden,_Birkenhead.JPG",Rept0n1x,CC BY-SA 3.0,https://creativecommons.org/licenses/by-sa/3.0
+cat_04,images/cat_04.jpg,Cat,Domestic Shorthair,https://commons.wikimedia.org/wiki/File:Cat_Nap_Sunning_Chair.jpg,Ron.Piggott,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0
+cat_05,images/cat_05.jpg,Cat,Domestic Shorthair,https://commons.wikimedia.org/wiki/File:Domestic_short-haired_cat_(74378).jpg,Axshazxaf,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0
+dog_unknown_01,images/dog_unknown_01.jpg,Dog,Mixed Breed,https://commons.wikimedia.org/wiki/File:009_Sleepy_senior_dog_-_old_mixed_breed_dog_in_Cuba.jpg,Marek Ślusarczyk (Tupungato) Photo portfolio,CC BY 3.0,https://creativecommons.org/licenses/by/3.0
+dog_unknown_02,images/dog_unknown_02.jpg,Dog,Mixed Breed,https://commons.wikimedia.org/wiki/File:01-Kundel_mixed_breed_dog.jpg,Maciek Godlewski,CC BY 2.5,https://creativecommons.org/licenses/by/2.5
+dog_unknown_03,images/dog_unknown_03.jpg,Dog,Mixed Breed,https://commons.wikimedia.org/wiki/File:100%25_Mutt.jpg,Campodemaizdecolorado,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0
+dog_unknown_04,images/dog_unknown_04.jpg,Dog,Mixed Breed,https://commons.wikimedia.org/wiki/File:A_small_mongrel.jpg,Janesalway,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0
+dog_unknown_05,images/dog_unknown_05.jpg,Dog,Mixed Breed,https://commons.wikimedia.org/wiki/File:Another_Mixed_Breed.jpg,Raku2040,CC BY-SA 3.0,https://creativecommons.org/licenses/by-sa/3.0

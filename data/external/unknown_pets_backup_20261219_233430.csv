@@ -1,0 +1,12 @@
+
+pet_id,image_path,species,reported_breed,source_url
+cat_01,images/cat_01.jpg,Cat,Unknown,Personal photograph
+dog_unknown_01,images/dog_unknown_01.jpg,Dog,Schnauzer,Personal photograph
+cat_02,images/cat_02.jpg,Cat,Unknown,Personal photograph
+cat_03,images/cat_03.jpg,Cat,Unknown,Personal photograph
+cat_04,images/cat_04.jpg,Cat,Unknown,Personal photograph
+cat_05,images/cat_05.jpg,Cat,Unknown,Personal photograph
+dog_unknown_02,images/dog_unknown_02.jpg,Dog,Unknown,Personal photograph
+dog_unknown_03,images/dog_unknown_03.jpg,Dog,Unknown,Personal photograph
+dog_unknown_04,images/dog_unknown_04.jpg,Dog,Unknown,Personal photograph
+dog_unknown_05,images/dog_unknown_05.jpg,Dog,Unknown,Personal photograph

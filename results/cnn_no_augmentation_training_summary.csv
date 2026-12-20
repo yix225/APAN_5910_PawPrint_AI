@@ -1,0 +1,2 @@
+run_name,architecture,training_seconds,epochs_completed,best_validation_loss
+cnn_no_augmentation,cnn,6085.957273244858,25,2.4648301186768906

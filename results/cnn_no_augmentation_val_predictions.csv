@@ -1,0 +1,737 @@
+sample_index,true_breed,predicted_breed,species,predicted_species,confidence,correct,top5_predictions
+0,American Bulldog,English Setter,Dog,Dog,0.22586044669151306,False,English Setter|Wheaten Terrier|Havanese|Great Pyrenees|Maine Coon
+1,Samoyed,Samoyed,Dog,Dog,0.19309265911579132,True,Samoyed|English Setter|Wheaten Terrier|Egyptian Mau|American Bulldog
+2,Abyssinian,Yorkshire Terrier,Cat,Dog,0.15889517962932587,False,Yorkshire Terrier|Leonberger|English Cocker Spaniel|Abyssinian|Basset Hound
+3,Scottish Terrier,Bombay,Dog,Cat,0.4966503381729126,False,Bombay|Newfoundland|Scottish Terrier|Siamese|Leonberger
+4,Havanese,English Setter,Dog,Dog,0.267805278301239,False,English Setter|Havanese|Wheaten Terrier|English Cocker Spaniel|Leonberger
+5,Staffordshire Bull Terrier,Pug,Dog,Dog,0.15976721048355103,False,Pug|Staffordshire Bull Terrier|German Shorthaired|English Setter|American Pit Bull Terrier
+6,American Bulldog,Basset Hound,Dog,Dog,0.2859191298484802,False,Basset Hound|American Bulldog|English Setter|Staffordshire Bull Terrier|German Shorthaired
+7,Pomeranian,Persian,Dog,Cat,0.37212133407592773,False,Persian|Pomeranian|Wheaten Terrier|Ragdoll|Maine Coon
+8,Japanese Chin,Scottish Terrier,Dog,Dog,0.1577068716287613,False,Scottish Terrier|Newfoundland|German Shorthaired|English Cocker Spaniel|Leonberger
+9,Newfoundland,Leonberger,Dog,Dog,0.3535926640033722,False,Leonberger|Yorkshire Terrier|Newfoundland|Maine Coon|Scottish Terrier
+10,Pug,Egyptian Mau,Dog,Cat,0.3720906376838684,False,Egyptian Mau|Bengal|Pug|American Pit Bull Terrier|Chihuahua
+11,Sphynx,Basset Hound,Cat,Dog,0.2025120109319687,False,Basset Hound|Beagle|Boxer|Sphynx|German Shorthaired
+12,Maine Coon,Yorkshire Terrier,Cat,Cat,0.2239144891500473,False,Yorkshire Terrier|Maine Coon|Egyptian Mau|Bengal|Leonberger
+13,Keeshond,Keeshond,Dog,Dog,0.6039597392082214,True,Keeshond|Russian Blue|British Shorthair|Havanese|Leonberger
+14,Samoyed,Samoyed,Dog,Dog,0.29893314838409424,True,Samoyed|Persian|Wheaten Terrier|Great Pyrenees|Pomeranian
+15,American Pit Bull Terrier,Miniature Pinscher,Dog,Dog,0.25880834460258484,False,Miniature Pinscher|American Pit Bull Terrier|Chihuahua|Bengal|Staffordshire Bull Terrier
+16,Samoyed,Ragdoll,Dog,Dog,0.13750006258487701,False,Ragdoll|Saint Bernard|Shiba Inu|Samoyed|Abyssinian
+17,Staffordshire Bull Terrier,English Setter,Dog,Dog,0.2789347469806671,False,English Setter|Basset Hound|German Shorthaired|Boxer|English Cocker Spaniel
+18,Abyssinian,Miniature Pinscher,Cat,Dog,0.2880914509296417,False,Miniature Pinscher|Yorkshire Terrier|Abyssinian|Bengal|Leonberger
+19,Staffordshire Bull Terrier,Beagle,Dog,Dog,0.12643222510814667,False,Beagle|Basset Hound|Scottish Terrier|Boxer|German Shorthaired
+20,Egyptian Mau,Egyptian Mau,Cat,Cat,0.9683070778846741,True,Egyptian Mau|Bengal|Yorkshire Terrier|Pug|Miniature Pinscher
+21,Bengal,Boxer,Cat,Dog,0.13375946879386902,False,Boxer|Abyssinian|Basset Hound|Sphynx|Beagle
+22,British Shorthair,Russian Blue,Cat,Cat,0.2560385763645172,False,Russian Blue|British Shorthair|Wheaten Terrier|Keeshond|Maine Coon
+23,Egyptian Mau,Egyptian Mau,Cat,Cat,0.8836144804954529,True,Egyptian Mau|Bengal|Yorkshire Terrier|Maine Coon|American Pit Bull Terrier
+24,Boxer,Basset Hound,Dog,Dog,0.2015959769487381,False,Basset Hound|Boxer|Saint Bernard|Beagle|Shiba Inu
+25,Russian Blue,Saint Bernard,Cat,Dog,0.20583821833133698,False,Saint Bernard|Beagle|Basset Hound|Shiba Inu|Boxer
+26,Birman,Russian Blue,Cat,Dog,0.06783634424209595,False,Russian Blue|Birman|British Shorthair|Ragdoll|Great Pyrenees
+27,Bengal,Bengal,Cat,Cat,0.46462178230285645,True,Bengal|Egyptian Mau|Yorkshire Terrier|Miniature Pinscher|American Pit Bull Terrier
+28,Birman,Ragdoll,Cat,Cat,0.30028286576271057,False,Ragdoll|Persian|Birman|Japanese Chin|Maine Coon
+29,Birman,British Shorthair,Cat,Cat,0.15380728244781494,False,British Shorthair|Russian Blue|Birman|Ragdoll|Persian
+30,Yorkshire Terrier,Boxer,Dog,Dog,0.19241976737976074,False,Boxer|Basset Hound|English Setter|English Cocker Spaniel|Saint Bernard
+31,Shiba Inu,Shiba Inu,Dog,Cat,0.16240449249744415,True,Shiba Inu|Maine Coon|Birman|Persian|Abyssinian
+32,Miniature Pinscher,Bengal,Dog,Cat,0.29472896456718445,False,Bengal|Miniature Pinscher|Yorkshire Terrier|Egyptian Mau|American Pit Bull Terrier
+33,Shiba Inu,Egyptian Mau,Dog,Cat,0.3544416129589081,False,Egyptian Mau|Bengal|Yorkshire Terrier|Maine Coon|Abyssinian
+34,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Dog,Dog,0.4714570939540863,True,Staffordshire Bull Terrier|American Bulldog|Saint Bernard|American Pit Bull Terrier|Basset Hound
+35,Staffordshire Bull Terrier,American Bulldog,Dog,Dog,0.1744205802679062,False,American Bulldog|Beagle|German Shorthaired|Shiba Inu|English Cocker Spaniel
+36,German Shorthaired,Basset Hound,Dog,Dog,0.19517695903778076,False,Basset Hound|Saint Bernard|English Setter|Boxer|Staffordshire Bull Terrier
+37,Newfoundland,Scottish Terrier,Dog,Dog,0.23262202739715576,False,Scottish Terrier|Newfoundland|Leonberger|Keeshond|Maine Coon
+38,Bengal,Bengal,Cat,Cat,0.5881044268608093,True,Bengal|Yorkshire Terrier|Egyptian Mau|Abyssinian|Miniature Pinscher
+39,American Pit Bull Terrier,Bengal,Dog,Cat,0.44192883372306824,False,Bengal|Egyptian Mau|Yorkshire Terrier|Abyssinian|Miniature Pinscher
+40,Great Pyrenees,English Setter,Dog,Dog,0.4492490291595459,False,English Setter|Wheaten Terrier|Egyptian Mau|Maine Coon|English Cocker Spaniel
+41,Shiba Inu,Shiba Inu,Dog,Dog,0.1495583951473236,True,Shiba Inu|Japanese Chin|Beagle|Persian|Maine Coon
+42,Saint Bernard,Basset Hound,Dog,Dog,0.2904525101184845,False,Basset Hound|Beagle|Saint Bernard|American Bulldog|Shiba Inu
+43,Bombay,Bombay,Cat,Cat,0.7395729422569275,True,Bombay|Sphynx|Scottish Terrier|Chihuahua|Newfoundland
+44,Leonberger,Yorkshire Terrier,Dog,Dog,0.1995334029197693,False,Yorkshire Terrier|English Cocker Spaniel|Maine Coon|Abyssinian|Shiba Inu
+45,Pomeranian,Abyssinian,Dog,Cat,0.22517603635787964,False,Abyssinian|Pomeranian|Chihuahua|Bengal|Persian
+46,Leonberger,Leonberger,Dog,Dog,0.28012511134147644,True,Leonberger|Havanese|Yorkshire Terrier|English Cocker Spaniel|English Setter
+47,Japanese Chin,Bombay,Dog,Cat,0.7257465124130249,False,Bombay|Newfoundland|Siamese|Miniature Pinscher|Scottish Terrier
+48,Birman,Maine Coon,Cat,Dog,0.17288103699684143,False,Maine Coon|Leonberger|Wheaten Terrier|Birman|Persian
+49,Maine Coon,Yorkshire Terrier,Cat,Dog,0.22836992144584656,False,Yorkshire Terrier|Maine Coon|Bengal|English Cocker Spaniel|Leonberger
+50,Chihuahua,Sphynx,Dog,Dog,0.3216487169265747,False,Sphynx|American Bulldog|Chihuahua|American Pit Bull Terrier|Beagle
+51,Japanese Chin,Samoyed,Dog,Dog,0.26221466064453125,False,Samoyed|Birman|Ragdoll|Great Pyrenees|American Bulldog
+52,Wheaten Terrier,Persian,Dog,Cat,0.2296191155910492,False,Persian|Birman|Ragdoll|Maine Coon|Japanese Chin
+53,Great Pyrenees,Great Pyrenees,Dog,Dog,0.2435920089483261,True,Great Pyrenees|Samoyed|Birman|Japanese Chin|Ragdoll
+54,Keeshond,Keeshond,Dog,Dog,0.715665340423584,True,Keeshond|British Shorthair|Russian Blue|Leonberger|Havanese
+55,Keeshond,Keeshond,Dog,Dog,0.2315298467874527,True,Keeshond|Havanese|Wheaten Terrier|English Setter|Great Pyrenees
+56,Sphynx,Shiba Inu,Cat,Dog,0.13193625211715698,False,Shiba Inu|Sphynx|Beagle|Abyssinian|Japanese Chin
+57,Saint Bernard,Abyssinian,Dog,Dog,0.28579336404800415,False,Abyssinian|Saint Bernard|Bengal|Shiba Inu|Miniature Pinscher
+58,Leonberger,Wheaten Terrier,Dog,Dog,0.11525780707597733,False,Wheaten Terrier|English Setter|English Cocker Spaniel|Maine Coon|Basset Hound
+59,Newfoundland,Scottish Terrier,Dog,Dog,0.18379734456539154,False,Scottish Terrier|Leonberger|Siamese|Newfoundland|Japanese Chin
+60,Pomeranian,Persian,Dog,Cat,0.17236191034317017,False,Persian|Sphynx|Pomeranian|Abyssinian|Birman
+61,American Pit Bull Terrier,Bengal,Dog,Dog,0.23711834847927094,False,Bengal|Yorkshire Terrier|Abyssinian|Saint Bernard|Miniature Pinscher
+62,Leonberger,Keeshond,Dog,Dog,0.24963265657424927,False,Keeshond|Leonberger|Japanese Chin|Birman|Maine Coon
+63,Persian,Maine Coon,Cat,Cat,0.21665003895759583,False,Maine Coon|Abyssinian|Yorkshire Terrier|Shiba Inu|English Cocker Spaniel
+64,American Bulldog,Beagle,Dog,Dog,0.203621506690979,False,Beagle|Basset Hound|Sphynx|Japanese Chin|American Bulldog
+65,American Bulldog,American Bulldog,Dog,Dog,0.41228586435317993,True,American Bulldog|Basset Hound|Beagle|English Setter|Saint Bernard
+66,Egyptian Mau,Egyptian Mau,Cat,Cat,0.7279714345932007,True,Egyptian Mau|Bengal|Yorkshire Terrier|Pug|American Pit Bull Terrier
+67,Birman,Siamese,Cat,Cat,0.23797255754470825,False,Siamese|Birman|Japanese Chin|Saint Bernard|Beagle
+68,Samoyed,Great Pyrenees,Dog,Dog,0.27557218074798584,False,Great Pyrenees|Samoyed|American Bulldog|English Setter|Birman
+69,Keeshond,German Shorthaired,Dog,Dog,0.16043050587177277,False,German Shorthaired|Havanese|Scottish Terrier|English Setter|English Cocker Spaniel
+70,Boxer,Basset Hound,Dog,Dog,0.14997290074825287,False,Basset Hound|German Shorthaired|Yorkshire Terrier|Beagle|Maine Coon
+71,Persian,English Setter,Cat,Dog,0.3108493387699127,False,English Setter|Wheaten Terrier|Havanese|Egyptian Mau|Maine Coon
+72,Persian,Havanese,Cat,Dog,0.1778031587600708,False,Havanese|Keeshond|Wheaten Terrier|Great Pyrenees|Persian
+73,Newfoundland,Basset Hound,Dog,Dog,0.31581220030784607,False,Basset Hound|Boxer|German Shorthaired|English Cocker Spaniel|Saint Bernard
+74,Persian,Great Pyrenees,Cat,Dog,0.2743166983127594,False,Great Pyrenees|Samoyed|Wheaten Terrier|Persian|Ragdoll
+75,Sphynx,American Bulldog,Cat,Dog,0.14793208241462708,False,American Bulldog|Shiba Inu|Boxer|Sphynx|Saint Bernard
+76,Russian Blue,Keeshond,Cat,Dog,0.26462069153785706,False,Keeshond|Havanese|British Shorthair|Russian Blue|Leonberger
+77,Staffordshire Bull Terrier,German Shorthaired,Dog,Dog,0.1762121617794037,False,German Shorthaired|English Setter|Basset Hound|Boxer|English Cocker Spaniel
+78,Basset Hound,Basset Hound,Dog,Dog,0.4937852919101715,True,Basset Hound|Saint Bernard|Boxer|Beagle|American Bulldog
+79,Ragdoll,Wheaten Terrier,Cat,Dog,0.15717360377311707,False,Wheaten Terrier|Persian|Maine Coon|Great Pyrenees|English Setter
+80,German Shorthaired,German Shorthaired,Dog,Dog,0.26133981347084045,True,German Shorthaired|Staffordshire Bull Terrier|English Cocker Spaniel|Boxer|Scottish Terrier
+81,Pug,Egyptian Mau,Dog,Cat,0.5402769446372986,False,Egyptian Mau|Pug|Bengal|American Pit Bull Terrier|English Setter
+82,English Setter,Siamese,Dog,Dog,0.09248342365026474,False,Siamese|Bombay|Staffordshire Bull Terrier|Newfoundland|Scottish Terrier
+83,British Shorthair,British Shorthair,Cat,Cat,0.2527329921722412,True,British Shorthair|Keeshond|Russian Blue|Maine Coon|Leonberger
+84,Sphynx,Beagle,Cat,Dog,0.13556736707687378,False,Beagle|Basset Hound|Boxer|Sphynx|Siamese
+85,Egyptian Mau,American Bulldog,Cat,Dog,0.16627410054206848,False,American Bulldog|English Setter|Great Pyrenees|Japanese Chin|Maine Coon
+86,German Shorthaired,German Shorthaired,Dog,Dog,0.17899279296398163,True,German Shorthaired|Great Pyrenees|Wheaten Terrier|English Cocker Spaniel|Scottish Terrier
+87,Siamese,Sphynx,Cat,Cat,0.14913076162338257,False,Sphynx|Maine Coon|Egyptian Mau|British Shorthair|Wheaten Terrier
+88,Yorkshire Terrier,Yorkshire Terrier,Dog,Dog,0.16226637363433838,True,Yorkshire Terrier|Maine Coon|Leonberger|English Cocker Spaniel|Havanese
+89,Persian,Persian,Cat,Cat,0.3085710108280182,True,Persian|Ragdoll|Birman|Maine Coon|Shiba Inu
+90,Great Pyrenees,Wheaten Terrier,Dog,Dog,0.30462947487831116,False,Wheaten Terrier|Maine Coon|English Setter|Great Pyrenees|Shiba Inu
+91,American Pit Bull Terrier,American Pit Bull Terrier,Dog,Dog,0.26693999767303467,True,American Pit Bull Terrier|Saint Bernard|Chihuahua|Miniature Pinscher|Pug
+92,Siamese,Japanese Chin,Cat,Dog,0.20456594228744507,False,Japanese Chin|Siamese|Birman|Ragdoll|Havanese
+93,Saint Bernard,Great Pyrenees,Dog,Dog,0.1992766112089157,False,Great Pyrenees|Havanese|Saint Bernard|English Setter|American Bulldog
+94,Wheaten Terrier,Egyptian Mau,Dog,Cat,0.4719420075416565,False,Egyptian Mau|Maine Coon|Wheaten Terrier|Yorkshire Terrier|Persian
+95,Scottish Terrier,Wheaten Terrier,Dog,Dog,0.2623901665210724,False,Wheaten Terrier|Maine Coon|English Cocker Spaniel|English Setter|Yorkshire Terrier
+96,American Bulldog,American Bulldog,Dog,Dog,0.2126566618680954,True,American Bulldog|Sphynx|Siamese|Beagle|Birman
+97,Ragdoll,Boxer,Cat,Dog,0.33438676595687866,False,Boxer|Basset Hound|Saint Bernard|Beagle|Sphynx
+98,Maine Coon,Beagle,Cat,Dog,0.1208399087190628,False,Beagle|American Bulldog|Maine Coon|Shiba Inu|Basset Hound
+99,Pug,American Pit Bull Terrier,Dog,Dog,0.1577952355146408,False,American Pit Bull Terrier|Chihuahua|Miniature Pinscher|Beagle|Sphynx
+100,English Cocker Spaniel,German Shorthaired,Dog,Dog,0.25669732689857483,False,German Shorthaired|Staffordshire Bull Terrier|English Setter|Basset Hound|Boxer
+101,Russian Blue,Egyptian Mau,Cat,Cat,0.5180910229682922,False,Egyptian Mau|Bombay|Russian Blue|British Shorthair|Bengal
+102,Boxer,German Shorthaired,Dog,Dog,0.14869923889636993,False,German Shorthaired|English Cocker Spaniel|Staffordshire Bull Terrier|Boxer|Leonberger
+103,Chihuahua,Chihuahua,Dog,Dog,0.2506839632987976,True,Chihuahua|American Pit Bull Terrier|Pug|Bengal|Miniature Pinscher
+104,Ragdoll,Birman,Cat,Dog,0.16962763667106628,False,Birman|Ragdoll|Japanese Chin|Saint Bernard|Siamese
+105,American Pit Bull Terrier,Bengal,Dog,Cat,0.5289803743362427,False,Bengal|Yorkshire Terrier|Abyssinian|Miniature Pinscher|Egyptian Mau
+106,Bengal,Bengal,Cat,Cat,0.40496888756752014,True,Bengal|Yorkshire Terrier|Egyptian Mau|Abyssinian|Miniature Pinscher
+107,Havanese,English Setter,Dog,Dog,0.13918019831180573,False,English Setter|Havanese|Leonberger|English Cocker Spaniel|German Shorthaired
+108,American Bulldog,Great Pyrenees,Dog,Dog,0.28034597635269165,False,Great Pyrenees|Samoyed|American Bulldog|Havanese|Japanese Chin
+109,Miniature Pinscher,Yorkshire Terrier,Dog,Cat,0.32548823952674866,False,Yorkshire Terrier|Bengal|Egyptian Mau|Abyssinian|Maine Coon
+110,American Bulldog,American Bulldog,Dog,Dog,0.28528550267219543,True,American Bulldog|Basset Hound|Japanese Chin|Saint Bernard|English Setter
+111,Basset Hound,Basset Hound,Dog,Dog,0.46421539783477783,True,Basset Hound|Beagle|Saint Bernard|Boxer|American Bulldog
+112,Pug,Bengal,Dog,Cat,0.3336830735206604,False,Bengal|Egyptian Mau|Pug|Yorkshire Terrier|American Pit Bull Terrier
+113,Persian,Yorkshire Terrier,Cat,Dog,0.35028162598609924,False,Yorkshire Terrier|Maine Coon|English Cocker Spaniel|Abyssinian|Leonberger
+114,Keeshond,Keeshond,Dog,Dog,0.32227665185928345,True,Keeshond|Wheaten Terrier|Russian Blue|British Shorthair|Maine Coon
+115,Japanese Chin,Egyptian Mau,Dog,Dog,0.11744312196969986,False,Egyptian Mau|Saint Bernard|Pug|Staffordshire Bull Terrier|Bengal
+116,Persian,Wheaten Terrier,Cat,Dog,0.4923230707645416,False,Wheaten Terrier|Persian|Maine Coon|English Setter|Havanese
+117,Sphynx,American Bulldog,Cat,Dog,0.45237624645233154,False,American Bulldog|Sphynx|Beagle|Shiba Inu|Samoyed
+118,English Cocker Spaniel,Basset Hound,Dog,Dog,0.16114309430122375,False,Basset Hound|Beagle|Saint Bernard|Maine Coon|English Setter
+119,Beagle,Saint Bernard,Dog,Dog,0.18027614057064056,False,Saint Bernard|Basset Hound|English Cocker Spaniel|Beagle|Staffordshire Bull Terrier
+120,Wheaten Terrier,Basset Hound,Dog,Dog,0.33158037066459656,False,Basset Hound|Beagle|Bengal|Boxer|Saint Bernard
+121,Miniature Pinscher,Miniature Pinscher,Dog,Dog,0.2580317258834839,True,Miniature Pinscher|Chihuahua|Bombay|Egyptian Mau|American Pit Bull Terrier
+122,Staffordshire Bull Terrier,English Setter,Dog,Dog,0.5654685497283936,False,English Setter|Pug|German Shorthaired|Egyptian Mau|Havanese
+123,Beagle,British Shorthair,Dog,Dog,0.1719067245721817,False,British Shorthair|Japanese Chin|Russian Blue|Maine Coon|Beagle
+124,Havanese,Great Pyrenees,Dog,Dog,0.19014853239059448,False,Great Pyrenees|Wheaten Terrier|English Setter|Havanese|Japanese Chin
+125,Shiba Inu,Maine Coon,Dog,Cat,0.2106751799583435,False,Maine Coon|Wheaten Terrier|Egyptian Mau|Bengal|Yorkshire Terrier
+126,Boxer,British Shorthair,Dog,Dog,0.15771697461605072,False,British Shorthair|Russian Blue|German Shorthaired|English Setter|Wheaten Terrier
+127,Staffordshire Bull Terrier,Russian Blue,Dog,Dog,0.13112328946590424,False,Russian Blue|British Shorthair|Egyptian Mau|Yorkshire Terrier|Bengal
+128,Great Pyrenees,Great Pyrenees,Dog,Dog,0.49386852979660034,True,Great Pyrenees|Samoyed|English Setter|Wheaten Terrier|American Bulldog
+129,Bengal,Egyptian Mau,Cat,Cat,0.31230348348617554,False,Egyptian Mau|Bengal|Chihuahua|American Pit Bull Terrier|Pug
+130,English Cocker Spaniel,Saint Bernard,Dog,Dog,0.2839583456516266,False,Saint Bernard|Beagle|Basset Hound|Shiba Inu|Miniature Pinscher
+131,Bombay,Bombay,Cat,Cat,0.5878549218177795,True,Bombay|Miniature Pinscher|Egyptian Mau|Newfoundland|Pug
+132,Wheaten Terrier,English Setter,Dog,Dog,0.30940335988998413,False,English Setter|Wheaten Terrier|Great Pyrenees|Samoyed|American Bulldog
+133,Miniature Pinscher,Saint Bernard,Dog,Dog,0.3903433382511139,False,Saint Bernard|Beagle|Sphynx|Basset Hound|Boxer
+134,Japanese Chin,American Bulldog,Dog,Dog,0.30616357922554016,False,American Bulldog|Staffordshire Bull Terrier|Saint Bernard|Basset Hound|Beagle
+135,English Setter,Leonberger,Dog,Dog,0.24584059417247772,False,Leonberger|Maine Coon|Keeshond|Wheaten Terrier|Havanese
+136,Ragdoll,Great Pyrenees,Cat,Dog,0.12005064636468887,False,Great Pyrenees|Shiba Inu|Wheaten Terrier|Maine Coon|Havanese
+137,Pug,Bengal,Dog,Dog,0.22547641396522522,False,Bengal|Pug|Miniature Pinscher|American Pit Bull Terrier|Chihuahua
+138,British Shorthair,British Shorthair,Cat,Cat,0.4059372544288635,True,British Shorthair|Egyptian Mau|Russian Blue|Maine Coon|Persian
+139,Wheaten Terrier,Wheaten Terrier,Dog,Dog,0.3166085183620453,True,Wheaten Terrier|Havanese|Maine Coon|English Setter|Japanese Chin
+140,English Setter,English Setter,Dog,Dog,0.23760657012462616,True,English Setter|English Cocker Spaniel|Basset Hound|Boxer|Havanese
+141,Great Pyrenees,English Setter,Dog,Dog,0.27205321192741394,False,English Setter|Havanese|Wheaten Terrier|Great Pyrenees|Japanese Chin
+142,Pomeranian,Persian,Dog,Cat,0.19140391051769257,False,Persian|Ragdoll|Birman|Samoyed|Great Pyrenees
+143,Russian Blue,Bombay,Cat,Cat,0.20414766669273376,False,Bombay|Sphynx|Egyptian Mau|Chihuahua|Russian Blue
+144,American Bulldog,American Bulldog,Dog,Dog,0.4784776568412781,True,American Bulldog|Samoyed|Japanese Chin|English Setter|Great Pyrenees
+145,Samoyed,Samoyed,Dog,Dog,0.156224325299263,True,Samoyed|Egyptian Mau|Wheaten Terrier|Great Pyrenees|Bengal
+146,Bombay,German Shorthaired,Cat,Dog,0.3133879005908966,False,German Shorthaired|Staffordshire Bull Terrier|Boxer|English Cocker Spaniel|Basset Hound
+147,Beagle,Saint Bernard,Dog,Dog,0.28750813007354736,False,Saint Bernard|American Bulldog|Staffordshire Bull Terrier|Beagle|American Pit Bull Terrier
+148,Leonberger,Leonberger,Dog,Dog,0.13818418979644775,True,Leonberger|Basset Hound|English Cocker Spaniel|German Shorthaired|English Setter
+149,German Shorthaired,Wheaten Terrier,Dog,Dog,0.1846262663602829,False,Wheaten Terrier|Maine Coon|Persian|Havanese|Yorkshire Terrier
+150,Keeshond,Newfoundland,Dog,Dog,0.5870785117149353,False,Newfoundland|Keeshond|Bombay|Leonberger|Scottish Terrier
+151,Sphynx,English Setter,Cat,Dog,0.24600626528263092,False,English Setter|Wheaten Terrier|Egyptian Mau|American Bulldog|Great Pyrenees
+152,Beagle,Saint Bernard,Dog,Dog,0.4229471683502197,False,Saint Bernard|Beagle|Basset Hound|American Bulldog|Bengal
+153,Keeshond,English Setter,Dog,Dog,0.2237703800201416,False,English Setter|Havanese|Keeshond|Wheaten Terrier|Egyptian Mau
+154,Shiba Inu,Japanese Chin,Dog,Dog,0.11233408749103546,False,Japanese Chin|Shiba Inu|Siamese|Havanese|English Setter
+155,Sphynx,Egyptian Mau,Cat,Dog,0.1920562982559204,False,Egyptian Mau|English Setter|Pug|Bengal|American Pit Bull Terrier
+156,Leonberger,Basset Hound,Dog,Dog,0.3569226562976837,False,Basset Hound|Saint Bernard|Boxer|Beagle|English Cocker Spaniel
+157,Miniature Pinscher,Bengal,Dog,Dog,0.2598484456539154,False,Bengal|Yorkshire Terrier|Pug|Miniature Pinscher|American Pit Bull Terrier
+158,Havanese,Wheaten Terrier,Dog,Dog,0.34398671984672546,False,Wheaten Terrier|Persian|Great Pyrenees|Havanese|Keeshond
+159,British Shorthair,Egyptian Mau,Cat,Cat,0.2849936783313751,False,Egyptian Mau|Maine Coon|British Shorthair|Russian Blue|English Setter
+160,Bengal,Egyptian Mau,Cat,Cat,0.25303736329078674,False,Egyptian Mau|Bengal|Pug|American Pit Bull Terrier|Yorkshire Terrier
+161,Havanese,English Setter,Dog,Dog,0.3847378194332123,False,English Setter|Havanese|English Cocker Spaniel|German Shorthaired|Pug
+162,Newfoundland,Havanese,Dog,Dog,0.2547277510166168,False,Havanese|Scottish Terrier|English Cocker Spaniel|Keeshond|German Shorthaired
+163,American Bulldog,American Bulldog,Dog,Dog,0.3470483124256134,True,American Bulldog|Saint Bernard|Basset Hound|Beagle|Shiba Inu
+164,German Shorthaired,English Cocker Spaniel,Dog,Dog,0.1433514952659607,False,English Cocker Spaniel|Boxer|German Shorthaired|Yorkshire Terrier|Leonberger
+165,Samoyed,Ragdoll,Dog,Cat,0.2943510413169861,False,Ragdoll|Birman|Persian|Samoyed|Japanese Chin
+166,Scottish Terrier,Bombay,Dog,Cat,0.5148821473121643,False,Bombay|Newfoundland|Scottish Terrier|Russian Blue|Leonberger
+167,Basset Hound,Basset Hound,Dog,Dog,0.190745547413826,True,Basset Hound|Saint Bernard|English Setter|Beagle|English Cocker Spaniel
+168,Sphynx,Chihuahua,Cat,Dog,0.32471156120300293,False,Chihuahua|American Pit Bull Terrier|Sphynx|Samoyed|Pomeranian
+169,Sphynx,Saint Bernard,Cat,Dog,0.34942492842674255,False,Saint Bernard|Sphynx|Chihuahua|Shiba Inu|American Pit Bull Terrier
+170,Saint Bernard,American Bulldog,Dog,Dog,0.6762609481811523,False,American Bulldog|Samoyed|Pug|Sphynx|Staffordshire Bull Terrier
+171,Bengal,Bengal,Cat,Dog,0.26677465438842773,True,Bengal|Basset Hound|Yorkshire Terrier|English Cocker Spaniel|Boxer
+172,British Shorthair,Basset Hound,Cat,Dog,0.30725520849227905,False,Basset Hound|American Bulldog|German Shorthaired|Boxer|Staffordshire Bull Terrier
+173,Shiba Inu,Basset Hound,Dog,Dog,0.1321859508752823,False,Basset Hound|Bengal|English Cocker Spaniel|Yorkshire Terrier|Saint Bernard
+174,Egyptian Mau,Egyptian Mau,Cat,Cat,0.4892052710056305,True,Egyptian Mau|Pug|Staffordshire Bull Terrier|Saint Bernard|English Setter
+175,Egyptian Mau,Egyptian Mau,Cat,Cat,0.37192976474761963,True,Egyptian Mau|Bengal|Yorkshire Terrier|Pug|Chihuahua
+176,Leonberger,Leonberger,Dog,Dog,0.5146057605743408,True,Leonberger|Keeshond|Havanese|Maine Coon|Newfoundland
+177,Shiba Inu,Shiba Inu,Dog,Dog,0.130209818482399,True,Shiba Inu|Basset Hound|Saint Bernard|English Cocker Spaniel|Boxer
+178,American Bulldog,English Setter,Dog,Dog,0.25954532623291016,False,English Setter|American Bulldog|Great Pyrenees|Samoyed|Egyptian Mau
+179,Miniature Pinscher,American Pit Bull Terrier,Dog,Dog,0.15400464832782745,False,American Pit Bull Terrier|Chihuahua|Beagle|Pug|American Bulldog
+180,Siamese,Birman,Cat,Cat,0.49500399827957153,False,Birman|Ragdoll|Siamese|Persian|Japanese Chin
+181,Miniature Pinscher,Boxer,Dog,Dog,0.2116229236125946,False,Boxer|German Shorthaired|English Cocker Spaniel|Scottish Terrier|Staffordshire Bull Terrier
+182,Shiba Inu,Beagle,Dog,Dog,0.2539849877357483,False,Beagle|Basset Hound|Shiba Inu|Sphynx|American Bulldog
+183,Saint Bernard,German Shorthaired,Dog,Dog,0.11339316517114639,False,German Shorthaired|Scottish Terrier|Newfoundland|Basset Hound|English Cocker Spaniel
+184,English Setter,English Setter,Dog,Dog,0.27096518874168396,True,English Setter|Havanese|German Shorthaired|Maine Coon|English Cocker Spaniel
+185,Pomeranian,Chihuahua,Dog,Dog,0.2945259213447571,False,Chihuahua|Pomeranian|American Pit Bull Terrier|Abyssinian|Pug
+186,Ragdoll,Ragdoll,Cat,Dog,0.16100750863552094,True,Ragdoll|Birman|Samoyed|Great Pyrenees|Japanese Chin
+187,Bombay,Bombay,Cat,Cat,0.7352900505065918,True,Bombay|Scottish Terrier|Newfoundland|British Shorthair|Russian Blue
+188,Japanese Chin,Sphynx,Dog,Dog,0.16705963015556335,False,Sphynx|Beagle|Japanese Chin|Boxer|Siamese
+189,Miniature Pinscher,Miniature Pinscher,Dog,Dog,0.4347415268421173,True,Miniature Pinscher|American Pit Bull Terrier|Bengal|Chihuahua|Yorkshire Terrier
+190,Bombay,Bombay,Cat,Cat,0.9174257516860962,True,Bombay|Newfoundland|Scottish Terrier|Russian Blue|Miniature Pinscher
+191,Basset Hound,Basset Hound,Dog,Dog,0.33153796195983887,True,Basset Hound|Beagle|Boxer|Saint Bernard|German Shorthaired
+192,English Setter,English Setter,Dog,Dog,0.47110655903816223,True,English Setter|Wheaten Terrier|Saint Bernard|English Cocker Spaniel|American Bulldog
+193,Pug,Pug,Dog,Dog,0.23213423788547516,True,Pug|American Bulldog|Staffordshire Bull Terrier|American Pit Bull Terrier|Japanese Chin
+194,Egyptian Mau,Egyptian Mau,Cat,Dog,0.30585694313049316,True,Egyptian Mau|Pug|English Setter|Maine Coon|British Shorthair
+195,Yorkshire Terrier,Yorkshire Terrier,Dog,Dog,0.3158338665962219,True,Yorkshire Terrier|Maine Coon|Bengal|English Cocker Spaniel|Wheaten Terrier
+196,Newfoundland,Basset Hound,Dog,Dog,0.2758323550224304,False,Basset Hound|Boxer|Saint Bernard|German Shorthaired|English Cocker Spaniel
+197,Chihuahua,Bengal,Dog,Dog,0.21790264546871185,False,Bengal|Pug|Yorkshire Terrier|Chihuahua|Egyptian Mau
+198,Egyptian Mau,Egyptian Mau,Cat,Cat,0.4312306046485901,True,Egyptian Mau|Pug|Bengal|English Setter|American Pit Bull Terrier
+199,Russian Blue,Keeshond,Cat,Dog,0.24611617624759674,False,Keeshond|Havanese|Wheaten Terrier|English Setter|Maine Coon
+200,Japanese Chin,Siamese,Dog,Cat,0.14081688225269318,False,Siamese|Ragdoll|Birman|Japanese Chin|Chihuahua
+201,Boxer,British Shorthair,Dog,Dog,0.18794094026088715,False,British Shorthair|Russian Blue|Newfoundland|Scottish Terrier|Keeshond
+202,Pug,American Bulldog,Dog,Dog,0.345939040184021,False,American Bulldog|Beagle|Sphynx|Basset Hound|Staffordshire Bull Terrier
+203,English Cocker Spaniel,English Setter,Dog,Dog,0.4419318437576294,False,English Setter|German Shorthaired|Basset Hound|English Cocker Spaniel|Havanese
+204,English Cocker Spaniel,Maine Coon,Dog,Dog,0.13983529806137085,False,Maine Coon|English Setter|Yorkshire Terrier|Basset Hound|Scottish Terrier
+205,Miniature Pinscher,Miniature Pinscher,Dog,Dog,0.2558872103691101,True,Miniature Pinscher|Bengal|American Pit Bull Terrier|Chihuahua|Bombay
+206,Wheaten Terrier,Wheaten Terrier,Dog,Dog,0.14254072308540344,True,Wheaten Terrier|Maine Coon|Havanese|English Setter|British Shorthair
+207,Wheaten Terrier,Maine Coon,Dog,Dog,0.18097329139709473,False,Maine Coon|English Setter|English Cocker Spaniel|Yorkshire Terrier|Leonberger
+208,Sphynx,Basset Hound,Cat,Dog,0.4052150845527649,False,Basset Hound|Boxer|German Shorthaired|English Cocker Spaniel|English Setter
+209,Leonberger,Yorkshire Terrier,Dog,Dog,0.21674585342407227,False,Yorkshire Terrier|Leonberger|English Cocker Spaniel|Abyssinian|Bengal
+210,Sphynx,Sphynx,Cat,Dog,0.17842930555343628,True,Sphynx|Abyssinian|Beagle|Shiba Inu|Yorkshire Terrier
+211,Beagle,American Bulldog,Dog,Dog,0.3556012511253357,False,American Bulldog|Basset Hound|Beagle|Sphynx|Staffordshire Bull Terrier
+212,Boxer,Boxer,Dog,Dog,0.1867700070142746,True,Boxer|Basset Hound|Saint Bernard|Beagle|Staffordshire Bull Terrier
+213,Miniature Pinscher,Chihuahua,Dog,Dog,0.3162127435207367,False,Chihuahua|American Pit Bull Terrier|Bombay|Miniature Pinscher|Sphynx
+214,American Bulldog,Maine Coon,Dog,Cat,0.1566067487001419,False,Maine Coon|British Shorthair|Egyptian Mau|Wheaten Terrier|Persian
+215,Abyssinian,Basset Hound,Cat,Dog,0.34591132402420044,False,Basset Hound|Saint Bernard|Beagle|Shiba Inu|Boxer
+216,Shiba Inu,Abyssinian,Dog,Dog,0.17208445072174072,False,Abyssinian|Shiba Inu|Beagle|Basset Hound|Saint Bernard
+217,Leonberger,Leonberger,Dog,Dog,0.3675554096698761,True,Leonberger|Havanese|Yorkshire Terrier|Keeshond|English Cocker Spaniel
+218,Miniature Pinscher,English Setter,Dog,Dog,0.16914790868759155,False,English Setter|German Shorthaired|Staffordshire Bull Terrier|Egyptian Mau|Basset Hound
+219,Boxer,Boxer,Dog,Dog,0.180195614695549,True,Boxer|English Cocker Spaniel|Yorkshire Terrier|Abyssinian|Basset Hound
+220,Great Pyrenees,Great Pyrenees,Dog,Dog,0.15316270291805267,True,Great Pyrenees|Wheaten Terrier|Shiba Inu|English Setter|Samoyed
+221,Staffordshire Bull Terrier,American Bulldog,Dog,Dog,0.48261675238609314,False,American Bulldog|Staffordshire Bull Terrier|Saint Bernard|Basset Hound|Beagle
+222,Leonberger,Leonberger,Dog,Dog,0.14387033879756927,True,Leonberger|English Setter|English Cocker Spaniel|Havanese|Wheaten Terrier
+223,English Cocker Spaniel,English Cocker Spaniel,Dog,Dog,0.15337735414505005,True,English Cocker Spaniel|Boxer|Wheaten Terrier|Shiba Inu|Sphynx
+224,American Pit Bull Terrier,Miniature Pinscher,Dog,Dog,0.283563494682312,False,Miniature Pinscher|Chihuahua|American Pit Bull Terrier|Bombay|Pug
+225,Siamese,Siamese,Cat,Cat,0.10474264621734619,True,Siamese|Sphynx|Japanese Chin|Ragdoll|Birman
+226,Russian Blue,British Shorthair,Cat,Cat,0.3300516605377197,False,British Shorthair|Russian Blue|Keeshond|Scottish Terrier|Newfoundland
+227,English Setter,English Setter,Dog,Dog,0.26593413949012756,True,English Setter|Egyptian Mau|Pug|Bengal|American Bulldog
+228,Bombay,Bombay,Cat,Cat,0.597796618938446,True,Bombay|Newfoundland|Scottish Terrier|Russian Blue|Siamese
+229,English Cocker Spaniel,Wheaten Terrier,Dog,Dog,0.2084033191204071,False,Wheaten Terrier|English Setter|Maine Coon|Persian|Egyptian Mau
+230,Abyssinian,Bengal,Cat,Dog,0.14034773409366608,False,Bengal|Egyptian Mau|Sphynx|Chihuahua|American Pit Bull Terrier
+231,Great Pyrenees,Great Pyrenees,Dog,Dog,0.417473703622818,True,Great Pyrenees|Samoyed|Wheaten Terrier|English Setter|Havanese
+232,Siamese,Japanese Chin,Cat,Dog,0.27326443791389465,False,Japanese Chin|Birman|Siamese|Ragdoll|Great Pyrenees
+233,British Shorthair,Russian Blue,Cat,Cat,0.3967629373073578,False,Russian Blue|British Shorthair|Egyptian Mau|Maine Coon|Wheaten Terrier
+234,Samoyed,Egyptian Mau,Dog,Dog,0.20671017467975616,False,Egyptian Mau|Wheaten Terrier|Maine Coon|English Setter|Great Pyrenees
+235,Bombay,Newfoundland,Cat,Dog,0.31250086426734924,False,Newfoundland|Leonberger|Scottish Terrier|German Shorthaired|Yorkshire Terrier
+236,Staffordshire Bull Terrier,Great Pyrenees,Dog,Dog,0.21344059705734253,False,Great Pyrenees|American Bulldog|Samoyed|Japanese Chin|English Setter
+237,German Shorthaired,Scottish Terrier,Dog,Dog,0.15986603498458862,False,Scottish Terrier|Newfoundland|Keeshond|Havanese|Leonberger
+238,Ragdoll,Persian,Cat,Cat,0.5677317380905151,False,Persian|Wheaten Terrier|Pomeranian|Maine Coon|Abyssinian
+239,Leonberger,Basset Hound,Dog,Dog,0.2651800215244293,False,Basset Hound|Boxer|English Cocker Spaniel|Saint Bernard|Beagle
+240,American Bulldog,Samoyed,Dog,Dog,0.4420223534107208,False,Samoyed|American Bulldog|Great Pyrenees|Saint Bernard|Shiba Inu
+241,Wheaten Terrier,Wheaten Terrier,Dog,Dog,0.552257776260376,True,Wheaten Terrier|Maine Coon|Great Pyrenees|Persian|Samoyed
+242,Havanese,Scottish Terrier,Dog,Dog,0.6164935827255249,False,Scottish Terrier|Havanese|German Shorthaired|Newfoundland|English Cocker Spaniel
+243,Birman,English Setter,Cat,Dog,0.18689292669296265,False,English Setter|American Bulldog|Wheaten Terrier|Samoyed|Great Pyrenees
+244,Keeshond,Keeshond,Dog,Dog,0.30289584398269653,True,Keeshond|Wheaten Terrier|Havanese|English Setter|Maine Coon
+245,Chihuahua,Miniature Pinscher,Dog,Dog,0.421629399061203,False,Miniature Pinscher|Chihuahua|Bengal|American Pit Bull Terrier|Yorkshire Terrier
+246,Leonberger,English Setter,Dog,Dog,0.27609580755233765,False,English Setter|Havanese|Wheaten Terrier|Maine Coon|English Cocker Spaniel
+247,Persian,English Setter,Cat,Dog,0.18856018781661987,False,English Setter|Wheaten Terrier|English Cocker Spaniel|Yorkshire Terrier|Maine Coon
+248,Basset Hound,Saint Bernard,Dog,Dog,0.1584545522928238,False,Saint Bernard|Basset Hound|Beagle|Shiba Inu|Boxer
+249,Yorkshire Terrier,Abyssinian,Dog,Dog,0.16604523360729218,False,Abyssinian|Yorkshire Terrier|English Cocker Spaniel|Maine Coon|Shiba Inu
+250,Bombay,Bombay,Cat,Cat,0.4649514853954315,True,Bombay|Newfoundland|Scottish Terrier|Staffordshire Bull Terrier|Russian Blue
+251,Pug,American Bulldog,Dog,Dog,0.21765708923339844,False,American Bulldog|Beagle|Staffordshire Bull Terrier|Basset Hound|Japanese Chin
+252,Chihuahua,Pomeranian,Dog,Dog,0.41021445393562317,False,Pomeranian|Abyssinian|Chihuahua|Yorkshire Terrier|Persian
+253,Samoyed,Shiba Inu,Dog,Dog,0.15463116765022278,False,Shiba Inu|American Bulldog|Samoyed|Beagle|Japanese Chin
+254,Basset Hound,English Setter,Dog,Dog,0.13714076578617096,False,English Setter|Maine Coon|Basset Hound|Havanese|Yorkshire Terrier
+255,English Cocker Spaniel,American Pit Bull Terrier,Dog,Dog,0.13037210702896118,False,American Pit Bull Terrier|Bengal|Pug|Egyptian Mau|Chihuahua
+256,Keeshond,Keeshond,Dog,Dog,0.6274306774139404,True,Keeshond|British Shorthair|Russian Blue|Scottish Terrier|Havanese
+257,German Shorthaired,German Shorthaired,Dog,Dog,0.19039148092269897,True,German Shorthaired|English Cocker Spaniel|Scottish Terrier|Beagle|Shiba Inu
+258,Bengal,Bengal,Cat,Cat,0.6028778553009033,True,Bengal|Egyptian Mau|Yorkshire Terrier|Miniature Pinscher|American Pit Bull Terrier
+259,Siamese,Wheaten Terrier,Cat,Dog,0.3295139670372009,False,Wheaten Terrier|Persian|Maine Coon|Egyptian Mau|Great Pyrenees
+260,English Setter,Egyptian Mau,Dog,Cat,0.44220060110092163,False,Egyptian Mau|English Setter|Wheaten Terrier|Maine Coon|Bengal
+261,Persian,Bengal,Cat,Cat,0.2845441997051239,False,Bengal|Egyptian Mau|Chihuahua|Abyssinian|American Pit Bull Terrier
+262,British Shorthair,Keeshond,Cat,Cat,0.30527517199516296,False,Keeshond|Russian Blue|British Shorthair|Persian|Birman
+263,Abyssinian,Abyssinian,Cat,Dog,0.1983756273984909,True,Abyssinian|Yorkshire Terrier|Maine Coon|Wheaten Terrier|Leonberger
+264,Keeshond,Keeshond,Dog,Dog,0.7792587280273438,True,Keeshond|British Shorthair|Russian Blue|Havanese|Leonberger
+265,Great Pyrenees,Wheaten Terrier,Dog,Dog,0.26228076219558716,False,Wheaten Terrier|Maine Coon|Havanese|Persian|English Setter
+266,Ragdoll,Siamese,Cat,Cat,0.27246806025505066,False,Siamese|Sphynx|Beagle|Boxer|Japanese Chin
+267,Pug,Pug,Dog,Dog,0.16345544159412384,True,Pug|Chihuahua|American Pit Bull Terrier|Beagle|Sphynx
+268,Keeshond,Keeshond,Dog,Dog,0.6000243425369263,True,Keeshond|Leonberger|Havanese|British Shorthair|Maine Coon
+269,Chihuahua,Maine Coon,Dog,Cat,0.2579635977745056,False,Maine Coon|Persian|British Shorthair|Keeshond|Wheaten Terrier
+270,English Cocker Spaniel,Yorkshire Terrier,Dog,Dog,0.18377675116062164,False,Yorkshire Terrier|Bengal|English Cocker Spaniel|Leonberger|Abyssinian
+271,Havanese,Basset Hound,Dog,Dog,0.12583722174167633,False,Basset Hound|Leonberger|English Cocker Spaniel|Boxer|Beagle
+272,Chihuahua,Chihuahua,Dog,Dog,0.26164790987968445,True,Chihuahua|American Pit Bull Terrier|Samoyed|American Bulldog|Sphynx
+273,American Pit Bull Terrier,Pomeranian,Dog,Dog,0.22989501059055328,False,Pomeranian|American Pit Bull Terrier|Pug|American Bulldog|English Setter
+274,Beagle,Saint Bernard,Dog,Dog,0.3226272165775299,False,Saint Bernard|Basset Hound|American Bulldog|Boxer|English Setter
+275,Scottish Terrier,Scottish Terrier,Dog,Dog,0.19579973816871643,True,Scottish Terrier|German Shorthaired|Havanese|English Setter|English Cocker Spaniel
+276,Siamese,Sphynx,Cat,Dog,0.12262751907110214,False,Sphynx|Wheaten Terrier|Havanese|Persian|Japanese Chin
+277,Boxer,Wheaten Terrier,Dog,Dog,0.2618122696876526,False,Wheaten Terrier|Great Pyrenees|English Setter|Samoyed|American Bulldog
+278,Wheaten Terrier,Shiba Inu,Dog,Dog,0.12886539101600647,False,Shiba Inu|Wheaten Terrier|Japanese Chin|Beagle|Maine Coon
+279,British Shorthair,German Shorthaired,Cat,Dog,0.1261303424835205,False,German Shorthaired|Staffordshire Bull Terrier|Japanese Chin|American Bulldog|Saint Bernard
+280,British Shorthair,Russian Blue,Cat,Cat,0.27613481879234314,False,Russian Blue|British Shorthair|Leonberger|Siamese|Japanese Chin
+281,Maine Coon,Beagle,Cat,Dog,0.22690704464912415,False,Beagle|Basset Hound|Shiba Inu|Maine Coon|Boxer
+282,Russian Blue,Russian Blue,Cat,Cat,0.27525246143341064,True,Russian Blue|British Shorthair|Egyptian Mau|Maine Coon|Bombay
+283,Boxer,Basset Hound,Dog,Dog,0.37257012724876404,False,Basset Hound|American Bulldog|Boxer|German Shorthaired|Saint Bernard
+284,American Bulldog,Bengal,Dog,Dog,0.2504960298538208,False,Bengal|Saint Bernard|Pug|American Pit Bull Terrier|English Setter
+285,Basset Hound,Basset Hound,Dog,Dog,0.3942336142063141,True,Basset Hound|Saint Bernard|Beagle|Boxer|American Bulldog
+286,Beagle,Sphynx,Dog,Dog,0.31204643845558167,False,Sphynx|Abyssinian|Boxer|Chihuahua|Miniature Pinscher
+287,Persian,Persian,Cat,Cat,0.5163978338241577,True,Persian|Maine Coon|Shiba Inu|Wheaten Terrier|Ragdoll
+288,Havanese,English Setter,Dog,Dog,0.15609286725521088,False,English Setter|Havanese|Wheaten Terrier|Maine Coon|Japanese Chin
+289,Yorkshire Terrier,English Setter,Dog,Dog,0.41001707315444946,False,English Setter|American Bulldog|Pug|Boxer|Staffordshire Bull Terrier
+290,German Shorthaired,Egyptian Mau,Dog,Cat,0.34971073269844055,False,Egyptian Mau|Maine Coon|English Setter|Bengal|Yorkshire Terrier
+291,Newfoundland,Newfoundland,Dog,Dog,0.2369668334722519,True,Newfoundland|Leonberger|English Cocker Spaniel|Scottish Terrier|German Shorthaired
+292,Japanese Chin,Beagle,Dog,Dog,0.2401362657546997,False,Beagle|Basset Hound|Shiba Inu|Japanese Chin|Saint Bernard
+293,Wheaten Terrier,Egyptian Mau,Dog,Cat,0.4685669541358948,False,Egyptian Mau|English Setter|Bengal|Pug|Yorkshire Terrier
+294,Boxer,Saint Bernard,Dog,Dog,0.41633838415145874,False,Saint Bernard|Staffordshire Bull Terrier|American Bulldog|Sphynx|Boxer
+295,Yorkshire Terrier,Shiba Inu,Dog,Dog,0.14649048447608948,False,Shiba Inu|Beagle|Maine Coon|Abyssinian|Yorkshire Terrier
+296,English Setter,English Setter,Dog,Dog,0.17797718942165375,True,English Setter|Wheaten Terrier|Havanese|Japanese Chin|Maine Coon
+297,Chihuahua,Pug,Dog,Dog,0.44032108783721924,False,Pug|Chihuahua|American Pit Bull Terrier|Bengal|Miniature Pinscher
+298,Persian,Japanese Chin,Cat,Dog,0.21152615547180176,False,Japanese Chin|Wheaten Terrier|Maine Coon|English Setter|Havanese
+299,Great Pyrenees,Basset Hound,Dog,Dog,0.16832813620567322,False,Basset Hound|Beagle|Boxer|American Bulldog|Saint Bernard
+300,Basset Hound,Basset Hound,Dog,Dog,0.40352195501327515,True,Basset Hound|Saint Bernard|Beagle|Boxer|American Bulldog
+301,Siamese,Pug,Cat,Dog,0.17447611689567566,False,Pug|American Pit Bull Terrier|Chihuahua|Egyptian Mau|Pomeranian
+302,Egyptian Mau,English Setter,Cat,Dog,0.38281574845314026,False,English Setter|German Shorthaired|Basset Hound|American Bulldog|Egyptian Mau
+303,Great Pyrenees,English Setter,Dog,Dog,0.09161553531885147,False,English Setter|Wheaten Terrier|Maine Coon|Shiba Inu|Pomeranian
+304,Havanese,English Setter,Dog,Dog,0.4548514485359192,False,English Setter|Havanese|Basset Hound|Pug|English Cocker Spaniel
+305,Shiba Inu,Basset Hound,Dog,Dog,0.2331157773733139,False,Basset Hound|Shiba Inu|Beagle|Abyssinian|Boxer
+306,Yorkshire Terrier,Yorkshire Terrier,Dog,Dog,0.18497028946876526,True,Yorkshire Terrier|Leonberger|Maine Coon|Bengal|Newfoundland
+307,American Bulldog,Samoyed,Dog,Dog,0.28367507457733154,False,Samoyed|American Bulldog|Great Pyrenees|Shiba Inu|English Setter
+308,Pomeranian,Pomeranian,Dog,Cat,0.3032301664352417,True,Pomeranian|Persian|Sphynx|Ragdoll|Shiba Inu
+309,Yorkshire Terrier,Yorkshire Terrier,Dog,Dog,0.15118183195590973,True,Yorkshire Terrier|Abyssinian|Chihuahua|Miniature Pinscher|Bengal
+310,Shiba Inu,Basset Hound,Dog,Dog,0.13476648926734924,False,Basset Hound|Shiba Inu|Saint Bernard|Boxer|English Cocker Spaniel
+311,Newfoundland,Newfoundland,Dog,Dog,0.10728423297405243,True,Newfoundland|Keeshond|Havanese|German Shorthaired|Scottish Terrier
+312,Yorkshire Terrier,Boxer,Dog,Dog,0.19536393880844116,False,Boxer|Basset Hound|English Cocker Spaniel|English Setter|Saint Bernard
+313,Siamese,Great Pyrenees,Cat,Dog,0.19262684881687164,False,Great Pyrenees|Samoyed|Japanese Chin|Birman|Ragdoll
+314,German Shorthaired,Staffordshire Bull Terrier,Dog,Dog,0.19724200665950775,False,Staffordshire Bull Terrier|German Shorthaired|English Setter|Pug|Saint Bernard
+315,Great Pyrenees,Wheaten Terrier,Dog,Dog,0.2510547637939453,False,Wheaten Terrier|Great Pyrenees|Samoyed|English Setter|Havanese
+316,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Dog,Dog,0.19161278009414673,True,Staffordshire Bull Terrier|German Shorthaired|Miniature Pinscher|English Cocker Spaniel|Boxer
+317,English Cocker Spaniel,Shiba Inu,Dog,Dog,0.14000311493873596,False,Shiba Inu|Wheaten Terrier|Maine Coon|Great Pyrenees|Beagle
+318,Great Pyrenees,Wheaten Terrier,Dog,Dog,0.37044528126716614,False,Wheaten Terrier|Great Pyrenees|Havanese|English Setter|Persian
+319,Egyptian Mau,Egyptian Mau,Cat,Cat,0.6346920728683472,True,Egyptian Mau|English Setter|Maine Coon|Wheaten Terrier|Pug
+320,Pug,American Bulldog,Dog,Dog,0.45755353569984436,False,American Bulldog|Beagle|Saint Bernard|Sphynx|Shiba Inu
+321,German Shorthaired,Basset Hound,Dog,Dog,0.2712469696998596,False,Basset Hound|German Shorthaired|Boxer|English Setter|English Cocker Spaniel
+322,American Bulldog,American Bulldog,Dog,Dog,0.242191344499588,True,American Bulldog|Great Pyrenees|English Setter|Samoyed|Staffordshire Bull Terrier
+323,American Pit Bull Terrier,Bengal,Dog,Dog,0.22124142944812775,False,Bengal|American Pit Bull Terrier|Egyptian Mau|Pug|Miniature Pinscher
+324,Basset Hound,Shiba Inu,Dog,Dog,0.08165077865123749,False,Shiba Inu|Ragdoll|Samoyed|English Setter|Pomeranian
+325,English Cocker Spaniel,Basset Hound,Dog,Dog,0.1429542750120163,False,Basset Hound|Beagle|Shiba Inu|Saint Bernard|Japanese Chin
+326,Shiba Inu,English Cocker Spaniel,Dog,Dog,0.0988442525267601,False,English Cocker Spaniel|English Setter|Staffordshire Bull Terrier|German Shorthaired|Bengal
+327,Samoyed,Great Pyrenees,Dog,Dog,0.4538361132144928,False,Great Pyrenees|Samoyed|Birman|Pomeranian|Persian
+328,Saint Bernard,Saint Bernard,Dog,Dog,0.2238650918006897,True,Saint Bernard|Basset Hound|Beagle|Boxer|Staffordshire Bull Terrier
+329,Havanese,Great Pyrenees,Dog,Dog,0.23088927567005157,False,Great Pyrenees|English Setter|Havanese|Wheaten Terrier|Pomeranian
+330,Saint Bernard,Saint Bernard,Dog,Dog,0.2533298432826996,True,Saint Bernard|Beagle|American Bulldog|Basset Hound|Sphynx
+331,Samoyed,Great Pyrenees,Dog,Dog,0.4108642041683197,False,Great Pyrenees|Samoyed|American Bulldog|Japanese Chin|English Setter
+332,Scottish Terrier,Newfoundland,Dog,Dog,0.5292649269104004,False,Newfoundland|Scottish Terrier|Leonberger|English Cocker Spaniel|German Shorthaired
+333,Leonberger,Basset Hound,Dog,Dog,0.17417509853839874,False,Basset Hound|Yorkshire Terrier|Bengal|Boxer|English Cocker Spaniel
+334,Keeshond,Keeshond,Dog,Dog,0.2562805712223053,True,Keeshond|Havanese|Wheaten Terrier|English Setter|Maine Coon
+335,Maine Coon,Maine Coon,Cat,Dog,0.09267173707485199,True,Maine Coon|Wheaten Terrier|English Cocker Spaniel|Yorkshire Terrier|Havanese
+336,Beagle,Sphynx,Dog,Dog,0.18008682131767273,False,Sphynx|Beagle|American Bulldog|Shiba Inu|Scottish Terrier
+337,Pomeranian,Abyssinian,Dog,Cat,0.23408368229866028,False,Abyssinian|Pomeranian|Persian|Sphynx|Chihuahua
+338,Ragdoll,Pomeranian,Cat,Dog,0.18683135509490967,False,Pomeranian|Persian|Shiba Inu|Abyssinian|Ragdoll
+339,Scottish Terrier,Newfoundland,Dog,Dog,0.357019305229187,False,Newfoundland|Scottish Terrier|Leonberger|English Cocker Spaniel|Bombay
+340,Yorkshire Terrier,English Cocker Spaniel,Dog,Dog,0.16810503602027893,False,English Cocker Spaniel|Wheaten Terrier|Yorkshire Terrier|English Setter|Maine Coon
+341,Ragdoll,Birman,Cat,Cat,0.3562506437301636,False,Birman|Persian|Ragdoll|Japanese Chin|Pomeranian
+342,Siamese,American Bulldog,Cat,Dog,0.19636906683444977,False,American Bulldog|Saint Bernard|Japanese Chin|Beagle|Sphynx
+343,Japanese Chin,Leonberger,Dog,Dog,0.22611115872859955,False,Leonberger|Newfoundland|Siamese|English Cocker Spaniel|Beagle
+344,Pomeranian,Persian,Dog,Dog,0.14575837552547455,False,Persian|Maine Coon|Wheaten Terrier|Havanese|Great Pyrenees
+345,Abyssinian,Egyptian Mau,Cat,Cat,0.7904514074325562,False,Egyptian Mau|Bengal|Pug|American Pit Bull Terrier|Chihuahua
+346,Boxer,Basset Hound,Dog,Dog,0.1566927433013916,False,Basset Hound|Boxer|Wheaten Terrier|English Cocker Spaniel|English Setter
+347,Great Pyrenees,Great Pyrenees,Dog,Dog,0.37873783707618713,True,Great Pyrenees|Samoyed|Wheaten Terrier|English Setter|Havanese
+348,Pomeranian,Samoyed,Dog,Dog,0.12402216345071793,False,Samoyed|Wheaten Terrier|Shiba Inu|Great Pyrenees|Saint Bernard
+349,Maine Coon,British Shorthair,Cat,Cat,0.2599041163921356,False,British Shorthair|Russian Blue|Keeshond|Maine Coon|Scottish Terrier
+350,Japanese Chin,Japanese Chin,Dog,Dog,0.13366006314754486,True,Japanese Chin|Saint Bernard|Siamese|Beagle|American Bulldog
+351,English Cocker Spaniel,English Setter,Dog,Dog,0.32009270787239075,False,English Setter|Wheaten Terrier|Egyptian Mau|English Cocker Spaniel|Maine Coon
+352,English Cocker Spaniel,Basset Hound,Dog,Dog,0.1439657062292099,False,Basset Hound|Saint Bernard|English Cocker Spaniel|German Shorthaired|Beagle
+353,Maine Coon,Maine Coon,Cat,Dog,0.2174663245677948,True,Maine Coon|Yorkshire Terrier|Abyssinian|Shiba Inu|Beagle
+354,Pug,Basset Hound,Dog,Dog,0.13386663794517517,False,Basset Hound|Beagle|English Setter|Japanese Chin|Boxer
+355,Siamese,Great Pyrenees,Cat,Dog,0.10914619266986847,False,Great Pyrenees|Samoyed|Birman|American Bulldog|Beagle
+356,Samoyed,Great Pyrenees,Dog,Dog,0.23725542426109314,False,Great Pyrenees|American Bulldog|Samoyed|Saint Bernard|Shiba Inu
+357,Yorkshire Terrier,Bengal,Dog,Cat,0.5799501538276672,False,Bengal|Miniature Pinscher|Yorkshire Terrier|Abyssinian|American Pit Bull Terrier
+358,Scottish Terrier,British Shorthair,Dog,Cat,0.3187066614627838,False,British Shorthair|Russian Blue|Egyptian Mau|Maine Coon|Bombay
+359,Leonberger,Leonberger,Dog,Dog,0.31612429022789,True,Leonberger|Yorkshire Terrier|Maine Coon|Wheaten Terrier|English Cocker Spaniel
+360,Egyptian Mau,English Setter,Cat,Dog,0.19797398149967194,False,English Setter|Wheaten Terrier|Maine Coon|Basset Hound|Boxer
+361,Great Pyrenees,Great Pyrenees,Dog,Dog,0.3054701089859009,True,Great Pyrenees|Samoyed|American Bulldog|Japanese Chin|Wheaten Terrier
+362,Birman,Birman,Cat,Cat,0.3469533622264862,True,Birman|Persian|Ragdoll|Japanese Chin|Siamese
+363,Birman,Samoyed,Cat,Dog,0.22637909650802612,False,Samoyed|Birman|Great Pyrenees|Ragdoll|American Bulldog
+364,English Cocker Spaniel,English Setter,Dog,Dog,0.30581939220428467,False,English Setter|English Cocker Spaniel|Havanese|Boxer|Basset Hound
+365,Abyssinian,Abyssinian,Cat,Cat,0.34826698899269104,True,Abyssinian|Yorkshire Terrier|Bengal|Maine Coon|Miniature Pinscher
+366,Pug,Pug,Dog,Dog,0.46847912669181824,True,Pug|Staffordshire Bull Terrier|American Pit Bull Terrier|Egyptian Mau|Chihuahua
+367,Havanese,American Bulldog,Dog,Dog,0.43419119715690613,False,American Bulldog|Samoyed|Great Pyrenees|English Setter|Japanese Chin
+368,Maine Coon,Bengal,Cat,Cat,0.27108824253082275,False,Bengal|Yorkshire Terrier|Egyptian Mau|Abyssinian|Maine Coon
+369,Ragdoll,Ragdoll,Cat,Cat,0.30636918544769287,True,Ragdoll|Birman|Persian|Samoyed|Great Pyrenees
+370,Great Pyrenees,Great Pyrenees,Dog,Dog,0.23196926712989807,True,Great Pyrenees|Samoyed|American Bulldog|English Setter|Shiba Inu
+371,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Dog,Dog,0.272629976272583,True,Staffordshire Bull Terrier|German Shorthaired|Boxer|Basset Hound|English Cocker Spaniel
+372,Yorkshire Terrier,Maine Coon,Dog,Dog,0.2790766954421997,False,Maine Coon|Yorkshire Terrier|Wheaten Terrier|Abyssinian|Shiba Inu
+373,Miniature Pinscher,Miniature Pinscher,Dog,Dog,0.43836843967437744,True,Miniature Pinscher|Bengal|American Pit Bull Terrier|Chihuahua|Yorkshire Terrier
+374,Havanese,Great Pyrenees,Dog,Dog,0.31736037135124207,False,Great Pyrenees|Samoyed|English Setter|Wheaten Terrier|American Bulldog
+375,Staffordshire Bull Terrier,Basset Hound,Dog,Dog,0.2723467946052551,False,Basset Hound|American Bulldog|Saint Bernard|Staffordshire Bull Terrier|Beagle
+376,Yorkshire Terrier,Persian,Dog,Dog,0.15362723171710968,False,Persian|Maine Coon|Birman|Great Pyrenees|Havanese
+377,Persian,Yorkshire Terrier,Cat,Dog,0.4695091247558594,False,Yorkshire Terrier|Abyssinian|Maine Coon|Leonberger|Bengal
+378,Newfoundland,Newfoundland,Dog,Dog,0.3079516887664795,True,Newfoundland|Scottish Terrier|Leonberger|English Cocker Spaniel|German Shorthaired
+379,British Shorthair,Japanese Chin,Cat,Dog,0.07230598479509354,False,Japanese Chin|Havanese|American Bulldog|Great Pyrenees|Sphynx
+380,Siamese,Great Pyrenees,Cat,Dog,0.21137791872024536,False,Great Pyrenees|Samoyed|English Setter|American Bulldog|Wheaten Terrier
+381,Saint Bernard,Havanese,Dog,Dog,0.15832875669002533,False,Havanese|English Setter|Japanese Chin|English Cocker Spaniel|Wheaten Terrier
+382,Pug,Pug,Dog,Dog,0.2273232489824295,True,Pug|Egyptian Mau|American Pit Bull Terrier|Chihuahua|Bombay
+383,Chihuahua,Pomeranian,Dog,Dog,0.22859472036361694,False,Pomeranian|Chihuahua|Abyssinian|American Pit Bull Terrier|Sphynx
+384,Beagle,Basset Hound,Dog,Dog,0.47534850239753723,False,Basset Hound|Saint Bernard|Beagle|Boxer|Shiba Inu
+385,Pug,Pug,Dog,Dog,0.3686646521091461,True,Pug|English Setter|American Bulldog|Egyptian Mau|Staffordshire Bull Terrier
+386,Japanese Chin,Great Pyrenees,Dog,Dog,0.2364303171634674,False,Great Pyrenees|Samoyed|American Bulldog|German Shorthaired|English Setter
+387,Abyssinian,Persian,Cat,Cat,0.2255968600511551,False,Persian|Wheaten Terrier|Maine Coon|Abyssinian|Yorkshire Terrier
+388,Keeshond,Wheaten Terrier,Dog,Dog,0.11636825650930405,False,Wheaten Terrier|Maine Coon|Keeshond|Havanese|Japanese Chin
+389,Persian,Pomeranian,Cat,Cat,0.24038682878017426,False,Pomeranian|Persian|Abyssinian|Maine Coon|Sphynx
+390,English Cocker Spaniel,Scottish Terrier,Dog,Dog,0.290316104888916,False,Scottish Terrier|Newfoundland|German Shorthaired|English Cocker Spaniel|Leonberger
+391,Keeshond,English Setter,Dog,Dog,0.2569609582424164,False,English Setter|Havanese|English Cocker Spaniel|Wheaten Terrier|German Shorthaired
+392,Egyptian Mau,Egyptian Mau,Cat,Cat,0.8679136037826538,True,Egyptian Mau|Bengal|Yorkshire Terrier|Abyssinian|Miniature Pinscher
+393,Bombay,Bombay,Cat,Cat,0.7085565328598022,True,Bombay|Miniature Pinscher|Egyptian Mau|American Pit Bull Terrier|Chihuahua
+394,Yorkshire Terrier,Bengal,Dog,Cat,0.40469104051589966,False,Bengal|Miniature Pinscher|Yorkshire Terrier|Egyptian Mau|American Pit Bull Terrier
+395,Shiba Inu,Basset Hound,Dog,Dog,0.17550256848335266,False,Basset Hound|Boxer|Beagle|German Shorthaired|Shiba Inu
+396,Siamese,Japanese Chin,Cat,Dog,0.08999288082122803,False,Japanese Chin|Siamese|Birman|Shiba Inu|Great Pyrenees
+397,American Bulldog,Saint Bernard,Dog,Dog,0.230597585439682,False,Saint Bernard|Basset Hound|American Bulldog|English Setter|Great Pyrenees
+398,Newfoundland,Newfoundland,Dog,Dog,0.3675892949104309,True,Newfoundland|Bombay|Scottish Terrier|Leonberger|English Cocker Spaniel
+399,Maine Coon,Birman,Cat,Dog,0.11079515516757965,False,Birman|Japanese Chin|Siamese|Persian|Maine Coon
+400,Keeshond,Keeshond,Dog,Dog,0.33506980538368225,True,Keeshond|Havanese|English Setter|Wheaten Terrier|Russian Blue
+401,Yorkshire Terrier,Yorkshire Terrier,Dog,Dog,0.22959405183792114,True,Yorkshire Terrier|Bengal|Pomeranian|Miniature Pinscher|Leonberger
+402,Pug,American Bulldog,Dog,Dog,0.25769180059432983,False,American Bulldog|Boxer|Basset Hound|Sphynx|Staffordshire Bull Terrier
+403,Ragdoll,Russian Blue,Cat,Cat,0.19781675934791565,False,Russian Blue|British Shorthair|Persian|Keeshond|Leonberger
+404,Maine Coon,Shiba Inu,Cat,Dog,0.2338879406452179,False,Shiba Inu|Abyssinian|Beagle|Maine Coon|Sphynx
+405,Saint Bernard,American Bulldog,Dog,Dog,0.22660622000694275,False,American Bulldog|Saint Bernard|Beagle|Japanese Chin|Basset Hound
+406,Bengal,Bengal,Cat,Cat,0.5743239521980286,True,Bengal|Egyptian Mau|Yorkshire Terrier|Miniature Pinscher|American Pit Bull Terrier
+407,American Bulldog,Basset Hound,Dog,Dog,0.2745303213596344,False,Basset Hound|Bengal|Beagle|Yorkshire Terrier|Saint Bernard
+408,Leonberger,Yorkshire Terrier,Dog,Dog,0.12912771105766296,False,Yorkshire Terrier|English Setter|Wheaten Terrier|English Cocker Spaniel|Maine Coon
+409,Bengal,Egyptian Mau,Cat,Cat,0.8418412804603577,False,Egyptian Mau|Bengal|Pug|American Pit Bull Terrier|English Setter
+410,Maine Coon,Bengal,Cat,Cat,0.5239521265029907,False,Bengal|Yorkshire Terrier|Egyptian Mau|Miniature Pinscher|Abyssinian
+411,English Setter,English Setter,Dog,Dog,0.25773534178733826,True,English Setter|English Cocker Spaniel|Basset Hound|Saint Bernard|Bengal
+412,Keeshond,Keeshond,Dog,Dog,0.36761802434921265,True,Keeshond|Maine Coon|Wheaten Terrier|Havanese|British Shorthair
+413,Pomeranian,Pomeranian,Dog,Dog,0.40584978461265564,True,Pomeranian|Abyssinian|Persian|Chihuahua|American Pit Bull Terrier
+414,Havanese,Wheaten Terrier,Dog,Dog,0.19437412917613983,False,Wheaten Terrier|Great Pyrenees|English Setter|Havanese|Persian
+415,Maine Coon,Maine Coon,Cat,Dog,0.24696779251098633,True,Maine Coon|Wheaten Terrier|Leonberger|Persian|Yorkshire Terrier
+416,Russian Blue,Russian Blue,Cat,Cat,0.5168852210044861,True,Russian Blue|British Shorthair|Keeshond|Ragdoll|Birman
+417,Abyssinian,Yorkshire Terrier,Cat,Dog,0.25931474566459656,False,Yorkshire Terrier|Egyptian Mau|Maine Coon|Bengal|Wheaten Terrier
+418,Beagle,Wheaten Terrier,Dog,Dog,0.12105665355920792,False,Wheaten Terrier|Shiba Inu|Scottish Terrier|Havanese|English Cocker Spaniel
+419,Miniature Pinscher,Miniature Pinscher,Dog,Dog,0.38800978660583496,True,Miniature Pinscher|Bengal|American Pit Bull Terrier|Bombay|Yorkshire Terrier
+420,Scottish Terrier,Staffordshire Bull Terrier,Dog,Dog,0.26826784014701843,False,Staffordshire Bull Terrier|Saint Bernard|Boxer|German Shorthaired|Newfoundland
+421,Abyssinian,Abyssinian,Cat,Dog,0.17013265192508698,True,Abyssinian|Maine Coon|Persian|Yorkshire Terrier|Shiba Inu
+422,German Shorthaired,Beagle,Dog,Dog,0.13614337146282196,False,Beagle|Basset Hound|Shiba Inu|Boxer|American Bulldog
+423,British Shorthair,British Shorthair,Cat,Cat,0.256492018699646,True,British Shorthair|Russian Blue|Ragdoll|Japanese Chin|Sphynx
+424,American Bulldog,American Bulldog,Dog,Dog,0.48046019673347473,True,American Bulldog|Great Pyrenees|Samoyed|Saint Bernard|English Setter
+425,Miniature Pinscher,Bengal,Dog,Cat,0.5120314359664917,False,Bengal|Yorkshire Terrier|Miniature Pinscher|Egyptian Mau|American Pit Bull Terrier
+426,Leonberger,Leonberger,Dog,Dog,0.1813855916261673,True,Leonberger|Keeshond|Newfoundland|Maine Coon|Scottish Terrier
+427,Persian,Persian,Cat,Cat,0.4408681094646454,True,Persian|Wheaten Terrier|Maine Coon|Pomeranian|Ragdoll
+428,Newfoundland,Newfoundland,Dog,Dog,0.1738460510969162,True,Newfoundland|Leonberger|English Cocker Spaniel|German Shorthaired|Scottish Terrier
+429,Bombay,Keeshond,Cat,Dog,0.40773850679397583,False,Keeshond|Leonberger|British Shorthair|Havanese|Scottish Terrier
+430,Abyssinian,Basset Hound,Cat,Dog,0.14385710656642914,False,Basset Hound|Boxer|Miniature Pinscher|Saint Bernard|Beagle
+431,Sphynx,Saint Bernard,Cat,Dog,0.5325216054916382,False,Saint Bernard|Beagle|American Bulldog|Shiba Inu|Basset Hound
+432,Birman,Birman,Cat,Cat,0.28654932975769043,True,Birman|Persian|Keeshond|Japanese Chin|Ragdoll
+433,Persian,Maine Coon,Cat,Cat,0.10403519123792648,False,Maine Coon|British Shorthair|Persian|Sphynx|Japanese Chin
+434,Japanese Chin,Japanese Chin,Dog,Dog,0.21615076065063477,True,Japanese Chin|Newfoundland|Keeshond|Scottish Terrier|Leonberger
+435,Saint Bernard,Saint Bernard,Dog,Dog,0.30970847606658936,True,Saint Bernard|Basset Hound|Beagle|American Bulldog|Boxer
+436,American Pit Bull Terrier,Boxer,Dog,Dog,0.24662630259990692,False,Boxer|English Cocker Spaniel|Abyssinian|Miniature Pinscher|Yorkshire Terrier
+437,Shiba Inu,Wheaten Terrier,Dog,Dog,0.14841262996196747,False,Wheaten Terrier|English Setter|Saint Bernard|Shiba Inu|Great Pyrenees
+438,Yorkshire Terrier,Egyptian Mau,Dog,Cat,0.44967153668403625,False,Egyptian Mau|Bengal|Yorkshire Terrier|Miniature Pinscher|Pug
+439,English Setter,German Shorthaired,Dog,Dog,0.18824969232082367,False,German Shorthaired|English Setter|Scottish Terrier|English Cocker Spaniel|Havanese
+440,Abyssinian,Persian,Cat,Cat,0.11704941093921661,False,Persian|British Shorthair|Scottish Terrier|Japanese Chin|Russian Blue
+441,American Pit Bull Terrier,Basset Hound,Dog,Dog,0.1333964467048645,False,Basset Hound|Beagle|Boxer|Shiba Inu|German Shorthaired
+442,Ragdoll,Ragdoll,Cat,Cat,0.30017563700675964,True,Ragdoll|Birman|Persian|Pomeranian|Russian Blue
+443,American Pit Bull Terrier,Egyptian Mau,Dog,Cat,0.3014015257358551,False,Egyptian Mau|Bengal|Chihuahua|American Pit Bull Terrier|Pug
+444,Keeshond,English Setter,Dog,Dog,0.16061757504940033,False,English Setter|Havanese|Wheaten Terrier|Maine Coon|Japanese Chin
+445,Egyptian Mau,Egyptian Mau,Cat,Cat,0.8575077056884766,True,Egyptian Mau|Bengal|Yorkshire Terrier|Pug|Maine Coon
+446,English Cocker Spaniel,Japanese Chin,Dog,Dog,0.1443188488483429,False,Japanese Chin|American Bulldog|Beagle|English Setter|Havanese
+447,Birman,Birman,Cat,Cat,0.23877325654029846,True,Birman|Japanese Chin|Siamese|Persian|Keeshond
+448,Shiba Inu,Egyptian Mau,Dog,Cat,0.26303303241729736,False,Egyptian Mau|Maine Coon|Wheaten Terrier|English Setter|Yorkshire Terrier
+449,Abyssinian,Shiba Inu,Cat,Dog,0.1495504081249237,False,Shiba Inu|Abyssinian|Beagle|Basset Hound|Maine Coon
+450,Abyssinian,Yorkshire Terrier,Cat,Dog,0.16059863567352295,False,Yorkshire Terrier|Abyssinian|Maine Coon|English Cocker Spaniel|Shiba Inu
+451,Yorkshire Terrier,Chihuahua,Dog,Dog,0.25631028413772583,False,Chihuahua|Bengal|American Pit Bull Terrier|Egyptian Mau|Pug
+452,Japanese Chin,American Bulldog,Dog,Dog,0.23175153136253357,False,American Bulldog|Samoyed|Great Pyrenees|Saint Bernard|Shiba Inu
+453,British Shorthair,Egyptian Mau,Cat,Cat,0.4663819968700409,False,Egyptian Mau|Maine Coon|English Setter|Pug|British Shorthair
+454,Ragdoll,Wheaten Terrier,Cat,Dog,0.2754764258861542,False,Wheaten Terrier|Persian|Maine Coon|English Setter|Shiba Inu
+455,Egyptian Mau,Egyptian Mau,Cat,Cat,0.8895165324211121,True,Egyptian Mau|Bengal|Yorkshire Terrier|Pug|American Pit Bull Terrier
+456,Pug,Egyptian Mau,Dog,Cat,0.5535303950309753,False,Egyptian Mau|Bengal|Pug|American Pit Bull Terrier|Chihuahua
+457,Staffordshire Bull Terrier,Bombay,Dog,Cat,0.5477356910705566,False,Bombay|Scottish Terrier|Newfoundland|Sphynx|Siamese
+458,Japanese Chin,Wheaten Terrier,Dog,Dog,0.3146020770072937,False,Wheaten Terrier|English Setter|Great Pyrenees|Havanese|Maine Coon
+459,English Setter,Great Pyrenees,Dog,Dog,0.55793297290802,False,Great Pyrenees|English Setter|Samoyed|American Bulldog|Havanese
+460,Scottish Terrier,Scottish Terrier,Dog,Dog,0.1934233456850052,True,Scottish Terrier|German Shorthaired|Newfoundland|Bombay|Staffordshire Bull Terrier
+461,Beagle,Beagle,Dog,Dog,0.1512400209903717,True,Beagle|Saint Bernard|Japanese Chin|American Bulldog|Sphynx
+462,Havanese,Leonberger,Dog,Dog,0.2607339918613434,False,Leonberger|Yorkshire Terrier|Maine Coon|English Cocker Spaniel|Havanese
+463,German Shorthaired,Miniature Pinscher,Dog,Dog,0.21740740537643433,False,Miniature Pinscher|Staffordshire Bull Terrier|Bengal|German Shorthaired|American Pit Bull Terrier
+464,English Setter,Great Pyrenees,Dog,Dog,0.22829055786132812,False,Great Pyrenees|Samoyed|American Bulldog|Birman|Japanese Chin
+465,British Shorthair,Beagle,Cat,Dog,0.14261628687381744,False,Beagle|Shiba Inu|American Bulldog|Saint Bernard|Sphynx
+466,Leonberger,Leonberger,Dog,Dog,0.30605819821357727,True,Leonberger|Newfoundland|Yorkshire Terrier|Maine Coon|Scottish Terrier
+467,Scottish Terrier,Bombay,Dog,Cat,0.7268252372741699,False,Bombay|Newfoundland|Scottish Terrier|Staffordshire Bull Terrier|Miniature Pinscher
+468,Scottish Terrier,German Shorthaired,Dog,Dog,0.28814697265625,False,German Shorthaired|English Setter|Staffordshire Bull Terrier|English Cocker Spaniel|Scottish Terrier
+469,English Setter,Samoyed,Dog,Dog,0.2036096155643463,False,Samoyed|Great Pyrenees|Ragdoll|American Bulldog|Persian
+470,Beagle,American Bulldog,Dog,Dog,0.3763374388217926,False,American Bulldog|Samoyed|Saint Bernard|Great Pyrenees|Shiba Inu
+471,Samoyed,Ragdoll,Dog,Cat,0.18514031171798706,False,Ragdoll|Persian|Pomeranian|Birman|Shiba Inu
+472,Leonberger,Leonberger,Dog,Dog,0.10861383378505707,True,Leonberger|Shiba Inu|English Cocker Spaniel|Maine Coon|Wheaten Terrier
+473,Pomeranian,Persian,Dog,Cat,0.24682699143886566,False,Persian|Pomeranian|Maine Coon|Wheaten Terrier|Abyssinian
+474,English Cocker Spaniel,Shiba Inu,Dog,Dog,0.11237803101539612,False,Shiba Inu|English Cocker Spaniel|Beagle|Maine Coon|English Setter
+475,Samoyed,Basset Hound,Dog,Dog,0.19524279236793518,False,Basset Hound|Shiba Inu|Beagle|Saint Bernard|English Cocker Spaniel
+476,Sphynx,Bengal,Cat,Dog,0.30483707785606384,False,Bengal|Egyptian Mau|Saint Bernard|English Setter|Yorkshire Terrier
+477,Russian Blue,Boxer,Cat,Dog,0.09693439304828644,False,Boxer|Egyptian Mau|German Shorthaired|English Setter|English Cocker Spaniel
+478,Russian Blue,Leonberger,Cat,Dog,0.23342254757881165,False,Leonberger|Keeshond|Newfoundland|British Shorthair|Russian Blue
+479,Beagle,Basset Hound,Dog,Dog,0.18897897005081177,False,Basset Hound|Saint Bernard|American Bulldog|Staffordshire Bull Terrier|Beagle
+480,Persian,Yorkshire Terrier,Cat,Dog,0.19315128028392792,False,Yorkshire Terrier|Leonberger|English Cocker Spaniel|Maine Coon|Abyssinian
+481,Egyptian Mau,Egyptian Mau,Cat,Cat,0.6775233745574951,True,Egyptian Mau|Bengal|Maine Coon|Yorkshire Terrier|English Setter
+482,Basset Hound,Boxer,Dog,Dog,0.2600332796573639,False,Boxer|Sphynx|Basset Hound|Beagle|American Bulldog
+483,Samoyed,Egyptian Mau,Dog,Dog,0.2508831024169922,False,Egyptian Mau|English Setter|Pug|American Bulldog|American Pit Bull Terrier
+484,Pomeranian,Samoyed,Dog,Dog,0.220218688249588,False,Samoyed|American Bulldog|American Pit Bull Terrier|Chihuahua|Sphynx
+485,Great Pyrenees,Great Pyrenees,Dog,Dog,0.444667786359787,True,Great Pyrenees|Samoyed|Japanese Chin|American Bulldog|Havanese
+486,Maine Coon,Maine Coon,Cat,Dog,0.2560155391693115,True,Maine Coon|Leonberger|Yorkshire Terrier|Wheaten Terrier|Havanese
+487,Bombay,Bombay,Cat,Cat,0.8100403547286987,True,Bombay|Newfoundland|Scottish Terrier|Miniature Pinscher|Siamese
+488,German Shorthaired,Wheaten Terrier,Dog,Dog,0.1770557016134262,False,Wheaten Terrier|English Setter|Havanese|English Cocker Spaniel|German Shorthaired
+489,Egyptian Mau,Egyptian Mau,Cat,Cat,0.6655007004737854,True,Egyptian Mau|Maine Coon|Wheaten Terrier|English Setter|Russian Blue
+490,Beagle,Basset Hound,Dog,Dog,0.5231917500495911,False,Basset Hound|Saint Bernard|Beagle|Boxer|Shiba Inu
+491,Leonberger,Leonberger,Dog,Dog,0.46805962920188904,True,Leonberger|Keeshond|Newfoundland|Havanese|Scottish Terrier
+492,Chihuahua,Egyptian Mau,Dog,Cat,0.5483653545379639,False,Egyptian Mau|Pug|Bengal|American Pit Bull Terrier|Chihuahua
+493,Basset Hound,Basset Hound,Dog,Dog,0.38947615027427673,True,Basset Hound|Saint Bernard|Beagle|Boxer|Bengal
+494,English Setter,Havanese,Dog,Dog,0.12375808507204056,False,Havanese|English Setter|Leonberger|English Cocker Spaniel|Scottish Terrier
+495,Maine Coon,Egyptian Mau,Cat,Cat,0.23055341839790344,False,Egyptian Mau|Maine Coon|Beagle|English Setter|Bengal
+496,Sphynx,Basset Hound,Cat,Dog,0.18418098986148834,False,Basset Hound|German Shorthaired|Staffordshire Bull Terrier|Boxer|Scottish Terrier
+497,Chihuahua,Egyptian Mau,Dog,Dog,0.204663947224617,False,Egyptian Mau|Pug|Chihuahua|American Pit Bull Terrier|Bengal
+498,Birman,Persian,Cat,Cat,0.12532001733779907,False,Persian|Birman|Maine Coon|Siamese|Wheaten Terrier
+499,Russian Blue,Wheaten Terrier,Cat,Dog,0.1140182614326477,False,Wheaten Terrier|British Shorthair|English Setter|Maine Coon|Havanese
+500,German Shorthaired,Egyptian Mau,Dog,Cat,0.2750105857849121,False,Egyptian Mau|English Setter|Russian Blue|British Shorthair|Maine Coon
+501,Wheaten Terrier,Wheaten Terrier,Dog,Dog,0.48977696895599365,True,Wheaten Terrier|Maine Coon|Samoyed|Great Pyrenees|Shiba Inu
+502,Yorkshire Terrier,Wheaten Terrier,Dog,Dog,0.18373890221118927,False,Wheaten Terrier|English Setter|Maine Coon|Havanese|English Cocker Spaniel
+503,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Dog,Dog,0.31611737608909607,True,Staffordshire Bull Terrier|American Bulldog|Saint Bernard|Japanese Chin|Boxer
+504,Persian,Persian,Cat,Cat,0.3838910758495331,True,Persian|Maine Coon|Wheaten Terrier|Pomeranian|Ragdoll
+505,Sphynx,American Bulldog,Cat,Dog,0.45861080288887024,False,American Bulldog|Beagle|Basset Hound|Sphynx|Saint Bernard
+506,English Cocker Spaniel,German Shorthaired,Dog,Dog,0.13204583525657654,False,German Shorthaired|Staffordshire Bull Terrier|Saint Bernard|English Cocker Spaniel|American Bulldog
+507,Basset Hound,Basset Hound,Dog,Dog,0.4824330806732178,True,Basset Hound|Beagle|American Bulldog|Saint Bernard|Boxer
+508,Miniature Pinscher,Chihuahua,Dog,Dog,0.2614056169986725,False,Chihuahua|American Pit Bull Terrier|Pug|Miniature Pinscher|Sphynx
+509,Newfoundland,Leonberger,Dog,Dog,0.1999201774597168,False,Leonberger|Newfoundland|Havanese|English Cocker Spaniel|Scottish Terrier
+510,Basset Hound,English Setter,Dog,Dog,0.45485761761665344,False,English Setter|Egyptian Mau|Pug|German Shorthaired|Wheaten Terrier
+511,Chihuahua,Miniature Pinscher,Dog,Dog,0.2179231196641922,False,Miniature Pinscher|Bengal|Chihuahua|Pug|American Pit Bull Terrier
+512,Great Pyrenees,Great Pyrenees,Dog,Dog,0.40663179755210876,True,Great Pyrenees|Samoyed|Wheaten Terrier|English Setter|Havanese
+513,Birman,Birman,Cat,Cat,0.19244122505187988,True,Birman|Abyssinian|Siamese|Ragdoll|Persian
+514,Boxer,Pug,Dog,Dog,0.16270066797733307,False,Pug|American Bulldog|American Pit Bull Terrier|Beagle|Chihuahua
+515,Scottish Terrier,Newfoundland,Dog,Dog,0.6145543456077576,False,Newfoundland|Scottish Terrier|Bombay|Leonberger|English Cocker Spaniel
+516,Ragdoll,English Setter,Cat,Dog,0.33143913745880127,False,English Setter|American Bulldog|Havanese|Great Pyrenees|Basset Hound
+517,Shiba Inu,German Shorthaired,Dog,Dog,0.2461494505405426,False,German Shorthaired|Staffordshire Bull Terrier|English Cocker Spaniel|American Bulldog|Beagle
+518,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Dog,Dog,0.37991324067115784,True,Staffordshire Bull Terrier|Saint Bernard|Basset Hound|American Bulldog|German Shorthaired
+519,Egyptian Mau,Egyptian Mau,Cat,Cat,0.7266288995742798,True,Egyptian Mau|Pug|Bengal|American Pit Bull Terrier|Chihuahua
+520,Basset Hound,Saint Bernard,Dog,Dog,0.3638252913951874,False,Saint Bernard|American Bulldog|Basset Hound|Staffordshire Bull Terrier|Beagle
+521,Havanese,Newfoundland,Dog,Dog,0.6193503141403198,False,Newfoundland|Scottish Terrier|Leonberger|English Cocker Spaniel|German Shorthaired
+522,Bombay,Bombay,Cat,Dog,0.42374780774116516,True,Bombay|Newfoundland|Scottish Terrier|Staffordshire Bull Terrier|German Shorthaired
+523,Birman,Ragdoll,Cat,Cat,0.2640726864337921,False,Ragdoll|Birman|Persian|Samoyed|Pomeranian
+524,Pomeranian,Pomeranian,Dog,Dog,0.42767098546028137,True,Pomeranian|Persian|Abyssinian|Wheaten Terrier|Maine Coon
+525,Saint Bernard,Basset Hound,Dog,Dog,0.2977219521999359,False,Basset Hound|Beagle|Saint Bernard|Boxer|Shiba Inu
+526,Chihuahua,Egyptian Mau,Dog,Cat,0.3217567503452301,False,Egyptian Mau|Bengal|English Setter|Yorkshire Terrier|Pug
+527,Scottish Terrier,German Shorthaired,Dog,Dog,0.23713470995426178,False,German Shorthaired|Scottish Terrier|Staffordshire Bull Terrier|English Cocker Spaniel|Havanese
+528,Bombay,Bombay,Cat,Cat,0.7482598423957825,True,Bombay|Sphynx|Miniature Pinscher|Chihuahua|American Pit Bull Terrier
+529,Persian,Maine Coon,Cat,Dog,0.2254180759191513,False,Maine Coon|Wheaten Terrier|Havanese|Persian|English Setter
+530,Bengal,Egyptian Mau,Cat,Cat,0.44671833515167236,False,Egyptian Mau|Bengal|Pug|Miniature Pinscher|American Pit Bull Terrier
+531,English Setter,Birman,Dog,Dog,0.14924252033233643,False,Birman|American Bulldog|Japanese Chin|Sphynx|Samoyed
+532,Staffordshire Bull Terrier,Keeshond,Dog,Dog,0.17633214592933655,False,Keeshond|Havanese|German Shorthaired|English Setter|Scottish Terrier
+533,British Shorthair,Keeshond,Cat,Dog,0.19372013211250305,False,Keeshond|Wheaten Terrier|Havanese|English Setter|Maine Coon
+534,Maine Coon,English Setter,Cat,Dog,0.3787495195865631,False,English Setter|Havanese|Wheaten Terrier|Maine Coon|Keeshond
+535,Great Pyrenees,Great Pyrenees,Dog,Dog,0.46632346510887146,True,Great Pyrenees|Samoyed|Wheaten Terrier|American Bulldog|Birman
+536,American Pit Bull Terrier,Bengal,Dog,Dog,0.2791859805583954,False,Bengal|Beagle|Yorkshire Terrier|Abyssinian|Basset Hound
+537,Great Pyrenees,Samoyed,Dog,Dog,0.35355430841445923,False,Samoyed|Great Pyrenees|American Bulldog|Saint Bernard|Wheaten Terrier
+538,Japanese Chin,Maine Coon,Dog,Dog,0.208814337849617,False,Maine Coon|Shiba Inu|Abyssinian|Yorkshire Terrier|Beagle
+539,American Pit Bull Terrier,Bengal,Dog,Cat,0.5399846434593201,False,Bengal|Egyptian Mau|English Setter|Pug|American Pit Bull Terrier
+540,Boxer,German Shorthaired,Dog,Dog,0.14826832711696625,False,German Shorthaired|Basset Hound|Boxer|English Setter|English Cocker Spaniel
+541,Samoyed,American Bulldog,Dog,Dog,0.43763670325279236,False,American Bulldog|Samoyed|Great Pyrenees|Saint Bernard|Beagle
+542,Newfoundland,English Cocker Spaniel,Dog,Dog,0.11905992776155472,False,English Cocker Spaniel|Leonberger|German Shorthaired|Newfoundland|Scottish Terrier
+543,Birman,Leonberger,Cat,Dog,0.3253955841064453,False,Leonberger|Keeshond|Newfoundland|Scottish Terrier|British Shorthair
+544,Pomeranian,Leonberger,Dog,Dog,0.41761940717697144,False,Leonberger|Newfoundland|Keeshond|Scottish Terrier|British Shorthair
+545,Saint Bernard,Saint Bernard,Dog,Dog,0.23726597428321838,True,Saint Bernard|American Bulldog|Basset Hound|Beagle|Shiba Inu
+546,Saint Bernard,Basset Hound,Dog,Dog,0.3051021993160248,False,Basset Hound|Beagle|Saint Bernard|Boxer|American Bulldog
+547,Beagle,Beagle,Dog,Dog,0.13382087647914886,True,Beagle|American Bulldog|Shiba Inu|Sphynx|Birman
+548,Russian Blue,Russian Blue,Cat,Dog,0.18430443108081818,True,Russian Blue|Staffordshire Bull Terrier|Pug|Newfoundland|British Shorthair
+549,Siamese,Japanese Chin,Cat,Dog,0.13433362543582916,False,Japanese Chin|Beagle|Siamese|Maine Coon|Scottish Terrier
+550,Wheaten Terrier,Wheaten Terrier,Dog,Dog,0.3916630148887634,True,Wheaten Terrier|English Setter|Maine Coon|English Cocker Spaniel|Boxer
+551,Ragdoll,Saint Bernard,Cat,Dog,0.1495451182126999,False,Saint Bernard|Boxer|Basset Hound|Beagle|Staffordshire Bull Terrier
+552,English Cocker Spaniel,German Shorthaired,Dog,Dog,0.14490346610546112,False,German Shorthaired|English Cocker Spaniel|Basset Hound|Wheaten Terrier|Shiba Inu
+553,Bombay,Newfoundland,Cat,Dog,0.1782563030719757,False,Newfoundland|Russian Blue|Leonberger|British Shorthair|Bombay
+554,Siamese,Birman,Cat,Cat,0.17922648787498474,False,Birman|Japanese Chin|Siamese|Ragdoll|Saint Bernard
+555,Chihuahua,American Pit Bull Terrier,Dog,Dog,0.25490349531173706,False,American Pit Bull Terrier|Pug|Chihuahua|Beagle|Bengal
+556,English Setter,English Setter,Dog,Dog,0.2026781141757965,True,English Setter|Basset Hound|American Bulldog|Staffordshire Bull Terrier|German Shorthaired
+557,Bengal,Egyptian Mau,Cat,Cat,0.44356945157051086,False,Egyptian Mau|Bengal|Pug|Yorkshire Terrier|American Pit Bull Terrier
+558,Saint Bernard,Japanese Chin,Dog,Dog,0.2397627979516983,False,Japanese Chin|Staffordshire Bull Terrier|Scottish Terrier|Newfoundland|Saint Bernard
+559,Keeshond,Havanese,Dog,Dog,0.34942173957824707,False,Havanese|Keeshond|English Setter|Great Pyrenees|Wheaten Terrier
+560,Maine Coon,Maine Coon,Cat,Cat,0.39918431639671326,True,Maine Coon|Yorkshire Terrier|Shiba Inu|Beagle|Wheaten Terrier
+561,Japanese Chin,English Setter,Dog,Dog,0.18776565790176392,False,English Setter|Japanese Chin|Great Pyrenees|Saint Bernard|Wheaten Terrier
+562,Birman,Shiba Inu,Cat,Dog,0.1838274896144867,False,Shiba Inu|Japanese Chin|Beagle|Samoyed|American Bulldog
+563,Bombay,Bombay,Cat,Cat,0.6129798889160156,True,Bombay|Newfoundland|Scottish Terrier|Staffordshire Bull Terrier|German Shorthaired
+564,Miniature Pinscher,English Cocker Spaniel,Dog,Dog,0.15903645753860474,False,English Cocker Spaniel|Leonberger|Basset Hound|Boxer|Yorkshire Terrier
+565,Abyssinian,Yorkshire Terrier,Cat,Cat,0.26308420300483704,False,Yorkshire Terrier|Bengal|Abyssinian|Maine Coon|Pomeranian
+566,Basset Hound,Basset Hound,Dog,Dog,0.31901323795318604,True,Basset Hound|Beagle|Saint Bernard|Shiba Inu|American Bulldog
+567,Ragdoll,Persian,Cat,Cat,0.21411360800266266,False,Persian|Ragdoll|Pomeranian|Birman|Russian Blue
+568,Beagle,Basset Hound,Dog,Dog,0.44448670744895935,False,Basset Hound|Saint Bernard|Boxer|Beagle|English Cocker Spaniel
+569,Saint Bernard,Saint Bernard,Dog,Dog,0.273746520280838,True,Saint Bernard|American Pit Bull Terrier|Staffordshire Bull Terrier|Pug|American Bulldog
+570,Scottish Terrier,Shiba Inu,Dog,Dog,0.09658500552177429,False,Shiba Inu|Maine Coon|Wheaten Terrier|Havanese|English Setter
+571,Pomeranian,Bombay,Dog,Cat,0.613787055015564,False,Bombay|Miniature Pinscher|Scottish Terrier|Newfoundland|Egyptian Mau
+572,Russian Blue,British Shorthair,Cat,Cat,0.22102157771587372,False,British Shorthair|Russian Blue|German Shorthaired|Japanese Chin|Siamese
+573,English Setter,English Setter,Dog,Dog,0.26631230115890503,True,English Setter|Wheaten Terrier|Great Pyrenees|Havanese|Samoyed
+574,Bombay,Bombay,Cat,Cat,0.9099860191345215,True,Bombay|Newfoundland|Siamese|Sphynx|Chihuahua
+575,Japanese Chin,Japanese Chin,Dog,Dog,0.22053875029087067,True,Japanese Chin|Scottish Terrier|Beagle|Siamese|Sphynx
+576,Boxer,Saint Bernard,Dog,Dog,0.13056540489196777,False,Saint Bernard|Boxer|Sphynx|Miniature Pinscher|Beagle
+577,Beagle,Shiba Inu,Dog,Dog,0.1743687391281128,False,Shiba Inu|Abyssinian|Bengal|Saint Bernard|Sphynx
+578,Keeshond,Leonberger,Dog,Dog,0.25791236758232117,False,Leonberger|Havanese|Keeshond|English Setter|English Cocker Spaniel
+579,Siamese,Great Pyrenees,Cat,Dog,0.2801499664783478,False,Great Pyrenees|Samoyed|Wheaten Terrier|English Setter|Havanese
+580,Wheaten Terrier,Wheaten Terrier,Dog,Dog,0.3931253254413605,True,Wheaten Terrier|Havanese|English Setter|Maine Coon|Keeshond
+581,Havanese,Keeshond,Dog,Dog,0.1730920374393463,False,Keeshond|British Shorthair|Maine Coon|Russian Blue|Havanese
+582,Havanese,English Setter,Dog,Dog,0.3073388636112213,False,English Setter|Havanese|Wheaten Terrier|English Cocker Spaniel|Leonberger
+583,Japanese Chin,Japanese Chin,Dog,Dog,0.27511709928512573,True,Japanese Chin|Great Pyrenees|Havanese|English Setter|Samoyed
+584,Scottish Terrier,Bombay,Dog,Dog,0.26842811703681946,False,Bombay|Newfoundland|Scottish Terrier|German Shorthaired|Staffordshire Bull Terrier
+585,Egyptian Mau,Egyptian Mau,Cat,Cat,0.561858057975769,True,Egyptian Mau|Bengal|Pug|Yorkshire Terrier|American Pit Bull Terrier
+586,Bengal,Yorkshire Terrier,Cat,Cat,0.2735230624675751,False,Yorkshire Terrier|Abyssinian|Bengal|Maine Coon|Egyptian Mau
+587,Keeshond,Wheaten Terrier,Dog,Dog,0.2184375673532486,False,Wheaten Terrier|English Setter|Havanese|Great Pyrenees|Maine Coon
+588,Miniature Pinscher,Miniature Pinscher,Dog,Dog,0.6313469409942627,True,Miniature Pinscher|American Pit Bull Terrier|Bengal|Bombay|Yorkshire Terrier
+589,Japanese Chin,Birman,Dog,Dog,0.11277438700199127,False,Birman|American Bulldog|Pomeranian|Scottish Terrier|Beagle
+590,Miniature Pinscher,Miniature Pinscher,Dog,Dog,0.3646244704723358,True,Miniature Pinscher|Staffordshire Bull Terrier|American Pit Bull Terrier|Chihuahua|German Shorthaired
+591,American Pit Bull Terrier,English Setter,Dog,Dog,0.31412091851234436,False,English Setter|American Bulldog|Pug|Saint Bernard|Egyptian Mau
+592,Boxer,Sphynx,Dog,Cat,0.24203164875507355,False,Sphynx|Abyssinian|Wheaten Terrier|Shiba Inu|Persian
+593,Bengal,Basset Hound,Cat,Dog,0.1746494323015213,False,Basset Hound|Bengal|Yorkshire Terrier|Beagle|German Shorthaired
+594,Miniature Pinscher,Basset Hound,Dog,Dog,0.25453653931617737,False,Basset Hound|English Setter|German Shorthaired|Boxer|English Cocker Spaniel
+595,Boxer,Basset Hound,Dog,Dog,0.20916865766048431,False,Basset Hound|Beagle|Boxer|English Setter|German Shorthaired
+596,Bengal,Egyptian Mau,Cat,Cat,0.7840946912765503,False,Egyptian Mau|Bengal|Pug|American Pit Bull Terrier|Yorkshire Terrier
+597,Russian Blue,Bombay,Cat,Cat,0.4283713102340698,False,Bombay|Egyptian Mau|Chihuahua|Russian Blue|American Pit Bull Terrier
+598,Shiba Inu,Egyptian Mau,Dog,Cat,0.23386478424072266,False,Egyptian Mau|Bengal|Maine Coon|English Setter|Yorkshire Terrier
+599,Newfoundland,Newfoundland,Dog,Dog,0.17250333726406097,True,Newfoundland|Scottish Terrier|German Shorthaired|Staffordshire Bull Terrier|Boxer
+600,Pug,Egyptian Mau,Dog,Cat,0.21872249245643616,False,Egyptian Mau|Bengal|American Pit Bull Terrier|Chihuahua|Pug
+601,Newfoundland,Newfoundland,Dog,Dog,0.28077128529548645,True,Newfoundland|Leonberger|Scottish Terrier|English Cocker Spaniel|Havanese
+602,Chihuahua,Chihuahua,Dog,Dog,0.26968809962272644,True,Chihuahua|Miniature Pinscher|American Pit Bull Terrier|Pug|Egyptian Mau
+603,Scottish Terrier,Yorkshire Terrier,Dog,Dog,0.20584207773208618,False,Yorkshire Terrier|Scottish Terrier|Newfoundland|Leonberger|German Shorthaired
+604,English Setter,Egyptian Mau,Dog,Cat,0.2916114628314972,False,Egyptian Mau|English Setter|Pug|British Shorthair|Russian Blue
+605,Abyssinian,English Setter,Cat,Dog,0.1575787216424942,False,English Setter|Saint Bernard|Basset Hound|English Cocker Spaniel|American Bulldog
+606,British Shorthair,British Shorthair,Cat,Cat,0.25385433435440063,True,British Shorthair|Russian Blue|Persian|Maine Coon|Egyptian Mau
+607,Yorkshire Terrier,English Cocker Spaniel,Dog,Dog,0.14099431037902832,False,English Cocker Spaniel|Yorkshire Terrier|Maine Coon|Abyssinian|Boxer
+608,German Shorthaired,Basset Hound,Dog,Dog,0.14730112254619598,False,Basset Hound|German Shorthaired|Beagle|Yorkshire Terrier|English Cocker Spaniel
+609,Sphynx,Sphynx,Cat,Cat,0.5880125164985657,True,Sphynx|Chihuahua|American Pit Bull Terrier|Pomeranian|Pug
+610,Newfoundland,Newfoundland,Dog,Dog,0.41504257917404175,True,Newfoundland|Scottish Terrier|German Shorthaired|Staffordshire Bull Terrier|Bombay
+611,Pug,Maine Coon,Dog,Dog,0.16322273015975952,False,Maine Coon|Japanese Chin|English Setter|Beagle|Egyptian Mau
+612,British Shorthair,British Shorthair,Cat,Dog,0.17172737419605255,True,British Shorthair|Keeshond|Russian Blue|Wheaten Terrier|Havanese
+613,Pomeranian,Samoyed,Dog,Dog,0.3089328110218048,False,Samoyed|Great Pyrenees|Birman|American Bulldog|Shiba Inu
+614,German Shorthaired,Miniature Pinscher,Dog,Dog,0.21252259612083435,False,Miniature Pinscher|Staffordshire Bull Terrier|American Pit Bull Terrier|English Cocker Spaniel|German Shorthaired
+615,Saint Bernard,Boxer,Dog,Dog,0.12447500973939896,False,Boxer|Beagle|Basset Hound|Abyssinian|Shiba Inu
+616,Ragdoll,Ragdoll,Cat,Cat,0.37277624011039734,True,Ragdoll|Birman|Persian|Japanese Chin|Samoyed
+617,Siamese,Keeshond,Cat,Dog,0.23993836343288422,False,Keeshond|Scottish Terrier|British Shorthair|Japanese Chin|Havanese
+618,Russian Blue,English Setter,Cat,Dog,0.11492926627397537,False,English Setter|Wheaten Terrier|Japanese Chin|Boxer|Havanese
+619,American Pit Bull Terrier,English Setter,Dog,Dog,0.18494123220443726,False,English Setter|Basset Hound|Maine Coon|German Shorthaired|Boxer
+620,British Shorthair,Russian Blue,Cat,Cat,0.3898474872112274,False,Russian Blue|British Shorthair|Ragdoll|Keeshond|Birman
+621,Basset Hound,English Setter,Dog,Dog,0.49614468216896057,False,English Setter|Basset Hound|German Shorthaired|Egyptian Mau|English Cocker Spaniel
+622,Sphynx,Sphynx,Cat,Dog,0.25774502754211426,True,Sphynx|Beagle|Shiba Inu|American Bulldog|Boxer
+623,Chihuahua,Egyptian Mau,Dog,Cat,0.6085818409919739,False,Egyptian Mau|Pug|Bengal|American Pit Bull Terrier|Chihuahua
+624,Birman,Japanese Chin,Cat,Dog,0.12561850249767303,False,Japanese Chin|Maine Coon|Beagle|Yorkshire Terrier|Shiba Inu
+625,Egyptian Mau,Egyptian Mau,Cat,Cat,0.5983749628067017,True,Egyptian Mau|Bengal|Miniature Pinscher|Yorkshire Terrier|Pug
+626,Beagle,Beagle,Dog,Dog,0.252147376537323,True,Beagle|Shiba Inu|Basset Hound|Japanese Chin|Saint Bernard
+627,Siamese,Abyssinian,Cat,Dog,0.1949133574962616,False,Abyssinian|Yorkshire Terrier|Pomeranian|Leonberger|Maine Coon
+628,Staffordshire Bull Terrier,Scottish Terrier,Dog,Dog,0.0954425036907196,False,Scottish Terrier|Japanese Chin|Havanese|Maine Coon|Wheaten Terrier
+629,Bengal,English Setter,Cat,Dog,0.11141383647918701,False,English Setter|Saint Bernard|Egyptian Mau|Basset Hound|Bengal
+630,Ragdoll,Samoyed,Cat,Dog,0.27772796154022217,False,Samoyed|Great Pyrenees|Persian|Ragdoll|Wheaten Terrier
+631,British Shorthair,Persian,Cat,Cat,0.14884698390960693,False,Persian|Abyssinian|Maine Coon|Yorkshire Terrier|Wheaten Terrier
+632,English Setter,Wheaten Terrier,Dog,Dog,0.18962788581848145,False,Wheaten Terrier|Maine Coon|Shiba Inu|English Cocker Spaniel|English Setter
+633,Saint Bernard,American Bulldog,Dog,Dog,0.5107973217964172,False,American Bulldog|Saint Bernard|Samoyed|Great Pyrenees|Japanese Chin
+634,Abyssinian,Abyssinian,Cat,Cat,0.22000621259212494,True,Abyssinian|Sphynx|Maine Coon|Shiba Inu|Bengal
+635,Shiba Inu,Saint Bernard,Dog,Dog,0.27661365270614624,False,Saint Bernard|English Setter|Basset Hound|Beagle|Shiba Inu
+636,American Pit Bull Terrier,Miniature Pinscher,Dog,Dog,0.17831066250801086,False,Miniature Pinscher|Chihuahua|Abyssinian|American Pit Bull Terrier|Bengal
+637,Samoyed,Samoyed,Dog,Dog,0.5992119312286377,True,Samoyed|Great Pyrenees|Wheaten Terrier|Persian|American Bulldog
+638,German Shorthaired,Egyptian Mau,Dog,Cat,0.7943424582481384,False,Egyptian Mau|English Setter|Bengal|Maine Coon|Pug
+639,American Bulldog,English Setter,Dog,Dog,0.17056556046009064,False,English Setter|Wheaten Terrier|Havanese|Shiba Inu|Boxer
+640,Great Pyrenees,Great Pyrenees,Dog,Dog,0.3074991703033447,True,Great Pyrenees|American Bulldog|Samoyed|Saint Bernard|Havanese
+641,Pug,Egyptian Mau,Dog,Cat,0.6239681839942932,False,Egyptian Mau|Pug|Bengal|American Pit Bull Terrier|Chihuahua
+642,Samoyed,Great Pyrenees,Dog,Dog,0.2744232714176178,False,Great Pyrenees|Samoyed|American Bulldog|Japanese Chin|Birman
+643,Boxer,Great Pyrenees,Dog,Dog,0.46391719579696655,False,Great Pyrenees|Samoyed|American Bulldog|Wheaten Terrier|English Setter
+644,Siamese,Siamese,Cat,Dog,0.1978086233139038,True,Siamese|Leonberger|Japanese Chin|Saint Bernard|Beagle
+645,Russian Blue,Samoyed,Cat,Dog,0.29520362615585327,False,Samoyed|Saint Bernard|Sphynx|Ragdoll|Chihuahua
+646,Maine Coon,Basset Hound,Cat,Dog,0.15172313153743744,False,Basset Hound|English Setter|Saint Bernard|English Cocker Spaniel|Boxer
+647,Samoyed,Great Pyrenees,Dog,Dog,0.2213657647371292,False,Great Pyrenees|American Bulldog|Samoyed|Birman|Pomeranian
+648,Basset Hound,Basset Hound,Dog,Dog,0.2915654182434082,True,Basset Hound|Boxer|Saint Bernard|Beagle|English Cocker Spaniel
+649,Russian Blue,German Shorthaired,Cat,Dog,0.16493605077266693,False,German Shorthaired|Newfoundland|Staffordshire Bull Terrier|Scottish Terrier|Russian Blue
+650,Bombay,Bombay,Cat,Cat,0.731707751750946,True,Bombay|Newfoundland|Siamese|Staffordshire Bull Terrier|Scottish Terrier
+651,Havanese,Yorkshire Terrier,Dog,Dog,0.28962141275405884,False,Yorkshire Terrier|Leonberger|Maine Coon|English Cocker Spaniel|Wheaten Terrier
+652,Shiba Inu,Saint Bernard,Dog,Dog,0.17478838562965393,False,Saint Bernard|Basset Hound|Beagle|Japanese Chin|American Bulldog
+653,Scottish Terrier,Bombay,Dog,Cat,0.4760456085205078,False,Bombay|Newfoundland|Staffordshire Bull Terrier|Siamese|Boxer
+654,Scottish Terrier,Maine Coon,Dog,Dog,0.15743426978588104,False,Maine Coon|Persian|Wheaten Terrier|Havanese|Pomeranian
+655,Sphynx,Sphynx,Cat,Dog,0.16934478282928467,True,Sphynx|Beagle|Shiba Inu|American Bulldog|Japanese Chin
+656,Birman,Shiba Inu,Cat,Dog,0.16829589009284973,False,Shiba Inu|Abyssinian|Maine Coon|Persian|Beagle
+657,Basset Hound,Staffordshire Bull Terrier,Dog,Dog,0.3410862982273102,False,Staffordshire Bull Terrier|American Bulldog|Basset Hound|Saint Bernard|Boxer
+658,British Shorthair,Wheaten Terrier,Cat,Dog,0.06966941058635712,False,Wheaten Terrier|Saint Bernard|German Shorthaired|English Setter|Basset Hound
+659,Wheaten Terrier,English Setter,Dog,Dog,0.2321971356868744,False,English Setter|Havanese|Wheaten Terrier|Maine Coon|Leonberger
+660,Saint Bernard,Saint Bernard,Dog,Dog,0.3057006001472473,True,Saint Bernard|Basset Hound|Beagle|Boxer|Shiba Inu
+661,Shiba Inu,Leonberger,Dog,Dog,0.3543645739555359,False,Leonberger|Yorkshire Terrier|Havanese|Maine Coon|English Cocker Spaniel
+662,Russian Blue,Wheaten Terrier,Cat,Dog,0.18763484060764313,False,Wheaten Terrier|Havanese|English Setter|English Cocker Spaniel|Keeshond
+663,Sphynx,English Setter,Cat,Dog,0.193306103348732,False,English Setter|Egyptian Mau|American Bulldog|Saint Bernard|Boxer
+664,American Bulldog,American Bulldog,Dog,Dog,0.4328426420688629,True,American Bulldog|Samoyed|Great Pyrenees|Saint Bernard|English Setter
+665,American Pit Bull Terrier,Maine Coon,Dog,Dog,0.1488790661096573,False,Maine Coon|Yorkshire Terrier|Abyssinian|Leonberger|Bengal
+666,Wheaten Terrier,Wheaten Terrier,Dog,Dog,0.19619743525981903,True,Wheaten Terrier|Shiba Inu|Maine Coon|Japanese Chin|Great Pyrenees
+667,Persian,Maine Coon,Cat,Dog,0.14369027316570282,False,Maine Coon|Wheaten Terrier|Shiba Inu|Havanese|Great Pyrenees
+668,Maine Coon,Bengal,Cat,Dog,0.25491762161254883,False,Bengal|Yorkshire Terrier|Abyssinian|Miniature Pinscher|Chihuahua
+669,Wheaten Terrier,Bengal,Dog,Cat,0.6843669414520264,False,Bengal|Egyptian Mau|Yorkshire Terrier|Maine Coon|Abyssinian
+670,German Shorthaired,English Setter,Dog,Dog,0.2972761392593384,False,English Setter|Basset Hound|Saint Bernard|American Bulldog|Beagle
+671,Beagle,Miniature Pinscher,Dog,Dog,0.17016281187534332,False,Miniature Pinscher|Egyptian Mau|Bengal|Yorkshire Terrier|English Setter
+672,American Pit Bull Terrier,Bengal,Dog,Dog,0.31832656264305115,False,Bengal|Miniature Pinscher|Yorkshire Terrier|American Pit Bull Terrier|Pug
+673,Chihuahua,American Pit Bull Terrier,Dog,Dog,0.2627582252025604,False,American Pit Bull Terrier|Chihuahua|Pomeranian|Samoyed|Pug
+674,British Shorthair,Pomeranian,Cat,Cat,0.1597307324409485,False,Pomeranian|Chihuahua|Abyssinian|Sphynx|Birman
+675,American Pit Bull Terrier,Saint Bernard,Dog,Dog,0.562630832195282,False,Saint Bernard|American Bulldog|Beagle|Basset Hound|Shiba Inu
+676,Pug,Chihuahua,Dog,Dog,0.3379393219947815,False,Chihuahua|Pug|American Pit Bull Terrier|Bengal|Egyptian Mau
+677,Newfoundland,Newfoundland,Dog,Dog,0.40149202942848206,True,Newfoundland|Leonberger|Scottish Terrier|Havanese|English Cocker Spaniel
+678,Birman,Maine Coon,Cat,Dog,0.137712761759758,False,Maine Coon|Persian|Wheaten Terrier|Leonberger|Abyssinian
+679,Japanese Chin,Persian,Dog,Cat,0.11210405081510544,False,Persian|Japanese Chin|Maine Coon|Birman|Ragdoll
+680,Bombay,Egyptian Mau,Cat,Cat,0.7811700701713562,False,Egyptian Mau|Pug|Bengal|American Pit Bull Terrier|Chihuahua
+681,Siamese,Ragdoll,Cat,Cat,0.1718226969242096,False,Ragdoll|Pomeranian|Sphynx|Chihuahua|Persian
+682,Pomeranian,Wheaten Terrier,Dog,Dog,0.10254787653684616,False,Wheaten Terrier|Samoyed|Persian|Great Pyrenees|Maine Coon
+683,Beagle,Beagle,Dog,Dog,0.1720871925354004,True,Beagle|Shiba Inu|American Bulldog|Japanese Chin|Birman
+684,Birman,Havanese,Cat,Dog,0.26426103711128235,False,Havanese|Wheaten Terrier|Great Pyrenees|English Setter|Keeshond
+685,Miniature Pinscher,Bengal,Dog,Cat,0.31300732493400574,False,Bengal|Abyssinian|Miniature Pinscher|Yorkshire Terrier|American Pit Bull Terrier
+686,Abyssinian,Egyptian Mau,Cat,Dog,0.2695639431476593,False,Egyptian Mau|Pomeranian|Chihuahua|American Pit Bull Terrier|Pug
+687,Abyssinian,Miniature Pinscher,Cat,Dog,0.2936559319496155,False,Miniature Pinscher|Chihuahua|American Pit Bull Terrier|Bengal|Abyssinian
+688,Sphynx,Sphynx,Cat,Cat,0.4203113615512848,True,Sphynx|Bombay|American Pit Bull Terrier|Beagle|Chihuahua
+689,Scottish Terrier,Scottish Terrier,Dog,Dog,0.2739320397377014,True,Scottish Terrier|Newfoundland|Bombay|English Cocker Spaniel|Siamese
+690,Wheaten Terrier,Wheaten Terrier,Dog,Dog,0.30450764298439026,True,Wheaten Terrier|Maine Coon|Egyptian Mau|English Setter|Yorkshire Terrier
+691,Abyssinian,Yorkshire Terrier,Cat,Dog,0.29362571239471436,False,Yorkshire Terrier|Bengal|Abyssinian|Miniature Pinscher|Leonberger
+692,Samoyed,Samoyed,Dog,Dog,0.379627525806427,True,Samoyed|Great Pyrenees|American Bulldog|Birman|English Setter
+693,Chihuahua,American Pit Bull Terrier,Dog,Dog,0.2883903384208679,False,American Pit Bull Terrier|Pug|Chihuahua|Pomeranian|Bengal
+694,Newfoundland,Basset Hound,Dog,Dog,0.18372203409671783,False,Basset Hound|English Setter|Boxer|Beagle|Havanese
+695,Boxer,Basset Hound,Dog,Dog,0.13691626489162445,False,Basset Hound|Beagle|Boxer|Shiba Inu|German Shorthaired
+696,Bengal,Basset Hound,Cat,Dog,0.41569942235946655,False,Basset Hound|Beagle|Bengal|Boxer|Yorkshire Terrier
+697,Havanese,Leonberger,Dog,Dog,0.23361952602863312,False,Leonberger|Maine Coon|Yorkshire Terrier|Wheaten Terrier|Keeshond
+698,Staffordshire Bull Terrier,Staffordshire Bull Terrier,Dog,Dog,0.28989702463150024,True,Staffordshire Bull Terrier|German Shorthaired|Scottish Terrier|Havanese|English Cocker Spaniel
+699,Leonberger,Yorkshire Terrier,Dog,Dog,0.23717474937438965,False,Yorkshire Terrier|Leonberger|English Cocker Spaniel|Maine Coon|Abyssinian
+700,Ragdoll,Samoyed,Cat,Dog,0.303040474653244,False,Samoyed|Great Pyrenees|Ragdoll|Japanese Chin|Birman
+701,Wheaten Terrier,Wheaten Terrier,Dog,Dog,0.3719543218612671,True,Wheaten Terrier|Maine Coon|English Setter|Egyptian Mau|Yorkshire Terrier
+702,Yorkshire Terrier,Pug,Dog,Dog,0.19900327920913696,False,Pug|Egyptian Mau|Yorkshire Terrier|Bengal|Maine Coon
+703,Boxer,Siamese,Dog,Dog,0.10982438921928406,False,Siamese|Beagle|Boxer|Japanese Chin|Basset Hound
+704,Wheaten Terrier,English Setter,Dog,Dog,0.11402811855077744,False,English Setter|Japanese Chin|Shiba Inu|Sphynx|Boxer
+705,Samoyed,Great Pyrenees,Dog,Dog,0.1807531714439392,False,Great Pyrenees|Wheaten Terrier|Samoyed|Persian|Maine Coon
+706,Scottish Terrier,Newfoundland,Dog,Dog,0.3290267586708069,False,Newfoundland|Staffordshire Bull Terrier|English Cocker Spaniel|Scottish Terrier|German Shorthaired
+707,Basset Hound,Basset Hound,Dog,Dog,0.2616880536079407,True,Basset Hound|Saint Bernard|Boxer|American Bulldog|Beagle
+708,Russian Blue,Russian Blue,Cat,Cat,0.17665304243564606,True,Russian Blue|British Shorthair|Persian|Leonberger|Maine Coon
+709,Staffordshire Bull Terrier,English Setter,Dog,Dog,0.2712603211402893,False,English Setter|Havanese|Wheaten Terrier|Great Pyrenees|American Bulldog
+710,American Pit Bull Terrier,Sphynx,Dog,Cat,0.16294637322425842,False,Sphynx|Persian|Pomeranian|Ragdoll|Abyssinian
+711,Basset Hound,English Setter,Dog,Dog,0.2171415090560913,False,English Setter|Basset Hound|German Shorthaired|Staffordshire Bull Terrier|Boxer
+712,Pomeranian,Yorkshire Terrier,Dog,Dog,0.3331303298473358,False,Yorkshire Terrier|Bengal|Abyssinian|Miniature Pinscher|Leonberger
+713,Ragdoll,Great Pyrenees,Cat,Dog,0.17549963295459747,False,Great Pyrenees|Samoyed|Japanese Chin|American Bulldog|Saint Bernard
+714,Chihuahua,Egyptian Mau,Dog,Cat,0.3805500864982605,False,Egyptian Mau|Bengal|English Setter|Maine Coon|Yorkshire Terrier
+715,Boxer,Boxer,Dog,Dog,0.27828919887542725,True,Boxer|Sphynx|Basset Hound|Beagle|Shiba Inu
+716,Havanese,Japanese Chin,Dog,Dog,0.12058790773153305,False,Japanese Chin|English Setter|Maine Coon|Egyptian Mau|Beagle
+717,Wheaten Terrier,Maine Coon,Dog,Dog,0.13671259582042694,False,Maine Coon|Yorkshire Terrier|English Cocker Spaniel|Wheaten Terrier|Shiba Inu
+718,Pomeranian,Abyssinian,Dog,Cat,0.1688443273305893,False,Abyssinian|Persian|Shiba Inu|Pomeranian|Maine Coon
+719,Bengal,Egyptian Mau,Cat,Cat,0.5913558602333069,False,Egyptian Mau|Bengal|Yorkshire Terrier|Pug|American Pit Bull Terrier
+720,Pomeranian,Pomeranian,Dog,Dog,0.10829691588878632,True,Pomeranian|Yorkshire Terrier|Pug|Egyptian Mau|Bengal
+721,Saint Bernard,Saint Bernard,Dog,Dog,0.4577547311782837,True,Saint Bernard|American Bulldog|Staffordshire Bull Terrier|Beagle|Sphynx
+722,Saint Bernard,Basset Hound,Dog,Dog,0.31255602836608887,False,Basset Hound|English Setter|Saint Bernard|Beagle|American Bulldog
+723,German Shorthaired,Bombay,Dog,Cat,0.6119326949119568,False,Bombay|Russian Blue|Egyptian Mau|Newfoundland|Pug
+724,Newfoundland,Basset Hound,Dog,Dog,0.15726016461849213,False,Basset Hound|German Shorthaired|Saint Bernard|Boxer|English Cocker Spaniel
+725,Bengal,Bengal,Cat,Cat,0.48426538705825806,True,Bengal|Egyptian Mau|Pug|Yorkshire Terrier|American Pit Bull Terrier
+726,Chihuahua,Egyptian Mau,Dog,Cat,0.48877963423728943,False,Egyptian Mau|Bengal|Yorkshire Terrier|Abyssinian|Miniature Pinscher
+727,Persian,Wheaten Terrier,Cat,Dog,0.3391435742378235,False,Wheaten Terrier|Maine Coon|Persian|Havanese|English Cocker Spaniel
+728,Maine Coon,Yorkshire Terrier,Cat,Dog,0.3163236975669861,False,Yorkshire Terrier|Maine Coon|Bengal|Leonberger|Wheaten Terrier
+729,German Shorthaired,Basset Hound,Dog,Dog,0.25852417945861816,False,Basset Hound|English Setter|Boxer|Saint Bernard|German Shorthaired
+730,English Setter,English Setter,Dog,Dog,0.2897132337093353,True,English Setter|Wheaten Terrier|Egyptian Mau|Maine Coon|English Cocker Spaniel
+731,Birman,Birman,Cat,Cat,0.3784556984901428,True,Birman|Siamese|Ragdoll|Japanese Chin|Persian
+732,Maine Coon,Shiba Inu,Cat,Dog,0.19594798982143402,False,Shiba Inu|Saint Bernard|Beagle|Great Pyrenees|Maine Coon
+733,Bengal,Bengal,Cat,Cat,0.42158040404319763,True,Bengal|Yorkshire Terrier|Saint Bernard|Basset Hound|Egyptian Mau
+734,Bombay,Scottish Terrier,Cat,Dog,0.36858415603637695,False,Scottish Terrier|Newfoundland|Bombay|German Shorthaired|Leonberger
+735,Russian Blue,Russian Blue,Cat,Cat,0.4076031446456909,True,Russian Blue|British Shorthair|Wheaten Terrier|Maine Coon|Keeshond

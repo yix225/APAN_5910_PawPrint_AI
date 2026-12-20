@@ -3,7 +3,6 @@ import argparse
 from pathlib import Path
 
 import pandas as pd
-
 from PIL import Image
 
 from src.predict import PetPredictor
@@ -13,29 +12,31 @@ def analyze_unknown(csv_path, checkpoint_path):
 
     csv_path = Path(csv_path)
 
+    if not csv_path.exists():
+        raise FileNotFoundError(csv_path)
+
     df = pd.read_csv(csv_path)
 
-    predictor = PetPredictor(
-        checkpoint_path
-    )
+    predictor = PetPredictor(checkpoint_path)
 
     results = []
 
     for _, row in df.iterrows():
 
-        image_path = (
-            csv_path.parent
-            / row["image_path"]
-        )
+        image_path = csv_path.parent / row["image_path"]
 
         if not image_path.exists():
-
             print("Missing image:", image_path)
             continue
 
-        image = Image.open(image_path)
+        try:
+            with Image.open(image_path) as image:
+                image = image.convert("RGB")
+                result = predictor.predict(image)
 
-        result = predictor.predict(image)
+        except Exception as e:
+            print("Failed:", image_path, e)
+            continue
 
         record = {
             "pet_id": row["pet_id"],
@@ -43,14 +44,16 @@ def analyze_unknown(csv_path, checkpoint_path):
             "predicted_species":
                 result["predicted_species"],
             "species_correct":
-                str(row["species"]).title()
+                str(row["species"]).strip().title()
                 == result["predicted_species"],
             "reported_breed":
                 row.get("reported_breed", ""),
             "top_prediction":
                 result["predictions"][0]["breed"],
-            "top_score": result["top_score"],
-            "entropy": result["normalized_entropy"],
+            "top_score":
+                result["top_score"],
+            "entropy":
+                result["normalized_entropy"],
             "confidence_status":
                 result["confidence_status"],
             "top5_predictions": "|".join(
@@ -61,16 +64,26 @@ def analyze_unknown(csv_path, checkpoint_path):
 
         results.append(record)
 
+        print("Completed:", row["pet_id"])
+
+    if not results:
+        raise RuntimeError(
+            "No valid pet images were evaluated."
+        )
+
     output = pd.DataFrame(results)
 
     Path("results").mkdir(exist_ok=True)
 
-    output.to_csv(
-        "results/unknown_pet_predictions.csv",
-        index=False
+    output_path = Path(
+        "results/unknown_pet_predictions.csv"
     )
 
+    output.to_csv(output_path, index=False)
+
+    print("\nEvaluation completed.")
     print(output.to_string(index=False))
+    print("\nResults saved to:", output_path)
 
     return output
 

@@ -1,0 +1,11 @@
+pet_id,known_species,predicted_species,species_correct,reported_breed,top_prediction,top_score,entropy,confidence_status,top5_predictions
+cat_01,Cat,Cat,True,Domestic Shorthair,Bengal,0.5945513248443604,0.3516158512063375,Moderate,Bengal|Egyptian Mau|Russian Blue|Bombay|Abyssinian
+cat_02,Cat,Cat,True,Domestic Shorthair,Bengal,0.4060443043708801,0.535129207868653,Uncertain,Bengal|Abyssinian|Egyptian Mau|Maine Coon|Ragdoll
+cat_03,Cat,Dog,False,Domestic Shorthair,Havanese,0.6745222210884094,0.4391727060553837,Moderate,Havanese|Beagle|English Cocker Spaniel|Shiba Inu|Pomeranian
+cat_04,Cat,Dog,False,Domestic Shorthair,Saint Bernard,0.4097546637058258,0.5234571843304532,Uncertain,Saint Bernard|American Bulldog|Beagle|Boxer|Basset Hound
+cat_05,Cat,Dog,False,Domestic Shorthair,Beagle,0.6171066761016846,0.34500228924936804,Moderate,Beagle|Shiba Inu|Chihuahua|Japanese Chin|Yorkshire Terrier
+dog_unknown_01,Dog,Dog,True,Mixed Breed,Leonberger,0.31053605675697327,0.6488280496288391,Uncertain,Leonberger|Staffordshire Bull Terrier|Basset Hound|Miniature Pinscher|English Cocker Spaniel
+dog_unknown_02,Dog,Dog,True,Mixed Breed,Samoyed,0.6488089561462402,0.3565741839938417,Moderate,Samoyed|Shiba Inu|Scottish Terrier|Pomeranian|Keeshond
+dog_unknown_03,Dog,Dog,True,Mixed Breed,Beagle,0.9720733165740967,0.04356251947928478,Concentrated,Beagle|German Shorthaired|Miniature Pinscher|Basset Hound|American Pit Bull Terrier
+dog_unknown_04,Dog,Dog,True,Mixed Breed,Havanese,0.4085770845413208,0.4351977987450002,Uncertain,Havanese|English Cocker Spaniel|Japanese Chin|Yorkshire Terrier|Beagle
+dog_unknown_05,Dog,Dog,True,Mixed Breed,Shiba Inu,0.9486258029937744,0.08457424505531043,Concentrated,Shiba Inu|Beagle|Pomeranian|Chihuahua|Samoyed
